@@ -1,0 +1,8681 @@
+{
+"PPT 9-0-1.0": {
+"VIG": [
+"PPT 9-0-1.0_ED2026"
+],
+"DER": [
+"PPT 9-0-1.0",
+"PPT 9-0-1.0_1M1",
+"PPT 9-0-1.0_ED1M1M2",
+"PPT 9-0-1.0_ED2",
+"PPT 9-0-1.0_ED2M1",
+"PPT 9-0-1.0_ED2M1M2"
+],
+"area": [
+"09. PLIEGOS TIPO (PPTA)"
+]
+},
+"PPT 9-0-3.0": {
+"VIG": [
+"PPT 9-0-3.0_ED2026"
+],
+"DER": [
+"PPT 9-0-3.0_ED1",
+"PPT 9-0-3.0_ED2",
+"PPT 9-0-3.0_ED2M1"
+],
+"area": [
+"09. PLIEGOS TIPO (PPTA)"
+]
+},
+"PPT 9-0-4.0": {
+"VIG": [
+"PPT 9-0-4.0_ED2026"
+],
+"DER": [
+"PPT 9-0-4.0",
+"PPT 9-0-4.0_1M1",
+"PPT 9-0-4.0_ED1M1M2",
+"PPT 9-0-4.0_ED2",
+"PPT 9-0-4.0_ED2M1",
+"PPT 9-0-4.0_ED2M1M2"
+],
+"area": [
+"09. PLIEGOS TIPO (PPTA)"
+]
+},
+"PPT 9-0-5.0": {
+"VIG": [
+"PPT 9-0-5.0_ED2026"
+],
+"DER": [
+"PPT 9-0-5.0",
+"PPT 9-0-5.0_2",
+"PPT 9-0-5.0_ED3",
+"PPT 9-0-5.0_ED3M1",
+"PPT 9-0-5.0_ED3M1M2",
+"PPT 9-0-5.0_ED3M1M2M3"
+],
+"area": [
+"09. PLIEGOS TIPO (PPTA)"
+]
+},
+"PPT 9-0-7.0": {
+"VIG": [
+"PPT 9-0-7.0_ED2026"
+],
+"DER": [
+"PPT 9-0-7.0_ED1",
+"PPT 9-0-7.0_ED1M1",
+"PPT 9-0-7.0_ED1M1M2"
+],
+"area": [
+"09. PLIEGOS TIPO (PPTA)"
+]
+},
+"PPT 9-1-0.0": {
+"VIG": [
+"PPT 9-1-0.0_ED2026"
+],
+"DER": [],
+"area": [
+"09. PLIEGOS TIPO (PPTA)"
+]
+},
+"PPT 9-1-0.1": {
+"VIG": [
+"PPT 9-1-0.1_ED2026"
+],
+"DER": [
+"PPT 9-1-0.1_ED1",
+"PPT 9-1-0.1_ED1M1",
+"PPT 9-1-0.1_ED1M1M2"
+],
+"area": [
+"09. PLIEGOS TIPO (PPTA)"
+]
+},
+"NAI 1-0-1.0": {
+"VIG": [
+"NAI 1-0-1.0"
+],
+"DER": [],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"NAI 1-0-2.0": {
+"VIG": [
+"NAI 1-0-2.0"
+],
+"DER": [],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"NAI 1-0-3.0": {
+"VIG": [
+"NAI 1-0-3.0"
+],
+"DER": [],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"NAI 1-0-4.0": {
+"VIG": [
+"NAI 1-0-4.0"
+],
+"DER": [],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"NAI 1-0-5.0": {
+"VIG": [
+"NAI 1-0-5.0"
+],
+"DER": [],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"NAI 2-0-1.0": {
+"VIG": [
+"NAI 2-0-1.0"
+],
+"DER": [],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"NAI 2-0-2.0": {
+"VIG": [
+"NAI 2-0-2.0"
+],
+"DER": [],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.365.513.5": {
+"VIG": [
+"ET 03.365.513.5_2E"
+],
+"DER": [
+"ET 03.365.513.5",
+"ET 03.365.513.5_2"
+],
+"area": [
+"06. PASOS A NIVEL"
+]
+},
+"ET 03.365.521.8": {
+"VIG": [
+"ET 03.365.521.8_3"
+],
+"DER": [
+"ET 03.365.521.8",
+"ET 03.365.521.8_2"
+],
+"area": [
+"06. PASOS A NIVEL"
+]
+},
+"ET 03.365.522.6": {
+"VIG": [
+"ET 03.365.522.6_2"
+],
+"DER": [
+"ET 03.365.522.6"
+],
+"area": [
+"06. PASOS A NIVEL"
+]
+},
+"ET 03.365.523.4": {
+"VIG": [
+"ET 03.365.523.4"
+],
+"DER": [
+"ET 03.365.523.4"
+],
+"area": [
+"06. PASOS A NIVEL"
+]
+},
+"ET 03.365.525.9": {
+"VIG": [
+"ET 03.365.525.9"
+],
+"DER": [
+"ET 03.365.525.9"
+],
+"area": [
+"06. PASOS A NIVEL"
+]
+},
+"ET 03.365.526.7": {
+"VIG": [
+"ET 03.365.526.7"
+],
+"DER": [
+"ET 03.365.526.7"
+],
+"area": [
+"06. PASOS A NIVEL"
+]
+},
+"ET 03.365.527.5": {
+"VIG": [
+"ET 03.365.527.5"
+],
+"DER": [
+"ET 03.365.527.5"
+],
+"area": [
+"06. PASOS A NIVEL"
+]
+},
+"ET 03.365.528.3": {
+"VIG": [
+"ET 03.365.528.3_2"
+],
+"DER": [
+"ET 03.365.528.3"
+],
+"area": [
+"06. PASOS A NIVEL"
+]
+},
+"ET 03.365.529.1": {
+"VIG": [
+"ET 03.365.529.1_2E"
+],
+"DER": [
+"ET 03.365.529.1",
+"ET 03.365.529.1_2"
+],
+"area": [
+"06. PASOS A NIVEL"
+]
+},
+"ET 03.365.540.8": {
+"VIG": [
+"ET 03.365.540.8"
+],
+"DER": [],
+"area": [
+"06. PASOS A NIVEL"
+]
+},
+"ET 03.365.541.6": {
+"VIG": [
+"ET 03.365.541.6_2"
+],
+"DER": [
+"ET 03.365.541.6"
+],
+"area": [
+"06. PASOS A NIVEL"
+]
+},
+"ET 03.365.542.4": {
+"VIG": [
+"ET 03.365.542.4"
+],
+"DER": [],
+"area": [
+"06. PASOS A NIVEL"
+]
+},
+"ET 03.365.543.2": {
+"VIG": [
+"ET 03.365.543.2"
+],
+"DER": [],
+"area": [
+"06. PASOS A NIVEL"
+]
+},
+"ET 03.365.545.7": {
+"VIG": [
+"ET 03.365.545.7"
+],
+"DER": [],
+"area": [
+"06. PASOS A NIVEL"
+]
+},
+"ET 03.365.551.5": {
+"VIG": [
+"ET 03.365.551.5"
+],
+"DER": [],
+"area": [
+"06. PASOS A NIVEL"
+]
+},
+"ET 03.365.555.6": {
+"VIG": [
+"ET 03.365.555.6"
+],
+"DER": [],
+"area": [
+"06. PASOS A NIVEL"
+]
+},
+"ET 03.365.556.4": {
+"VIG": [
+"ET 03.365.556.4_1M1"
+],
+"DER": [
+"ET 03.365.556.4"
+],
+"area": [
+"06. PASOS A NIVEL"
+]
+},
+"ET 03.365.560.6": {
+"VIG": [
+"ET 03.365.560.6"
+],
+"DER": [],
+"area": [
+"06. PASOS A NIVEL"
+]
+},
+"NAPN 6-0-0.0": {
+"VIG": [
+"NAPN 6-0-0.0"
+],
+"DER": [],
+"area": [
+"06. PASOS A NIVEL"
+]
+},
+"NAPN 6-0-1.0": {
+"VIG": [
+"NAPN 6-0-1.0_3M1E"
+],
+"DER": [
+"NAPN 6-0-1.0_3",
+"NAPN 6-0-1.0_3M1"
+],
+"area": [
+"06. PASOS A NIVEL"
+]
+},
+"NAPN 6-0-2.0": {
+"VIG": [
+"NAPN 6-0-2.0_ED1"
+],
+"DER": [],
+"area": [
+"06. PASOS A NIVEL"
+]
+},
+"NAG 9-0-0.0": {
+"VIG": [
+"NAG 9-0-0.0_ED3M1"
+],
+"DER": [
+"NAG 9-0-0.0",
+"NAG 9-0-0.0_1M1",
+"NAG 9-0-0.0_1M1M2",
+"NAG 9-0-0.0_ED2",
+"NAG 9-0-0.0_ED2M1",
+"NAG 9-0-0.0_ED3"
+],
+"area": [
+"08. BASE DE PRECIOS (BPA)"
+]
+},
+"NAG 9-0-0.1": {
+"VIG": [
+"NAG 9-0-0.1_ED2026"
+],
+"DER": [
+"NAG 9-0-0.1_ED1"
+],
+"area": [
+"08. BASE DE PRECIOS (BPA)"
+]
+},
+"NAP 2-0-0.0": {
+"VIG": [
+"NAP 2-0-0.0"
+],
+"DER": [],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAP 2-0-0.1": {
+"VIG": [
+"NAP 2-0-0.1"
+],
+"DER": [
+"NAP 2-0-0.1",
+"NAP 2-0-0.1_2",
+"NAP 2-0-0.1_2M1",
+"NAP 2-0-0.1_ED2M1M2"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAP 2-0-0.4": {
+"VIG": [
+"NAP 2-0-0.4"
+],
+"DER": [
+"NAP 2-0-0.4",
+"NAP 2-0-0.4_2",
+"NAP 2-0-0.4_2M1",
+"NAP 2-0-0.4_3",
+"NAP 2-0-0.4_ED3M1"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAP 2-0-0.5": {
+"VIG": [
+"NAP 2-0-0.5_ED1M1"
+],
+"DER": [
+"NAP 2-0-0.5"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAP 2-0-1.4": {
+"VIG": [
+"NAP 2-0-1.4_ED1M1"
+],
+"DER": [
+"NAP 2-0-1.4_ED1"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAP 2-1-1.2": {
+"VIG": [
+"NAP 2-1-1.2_3"
+],
+"DER": [
+"NAP 2-1-1.2",
+"NAP 2-1-1.2_2"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAP 2-4-0.0": {
+"VIG": [
+"NAP 2-4-0.0_ED1E1M1"
+],
+"DER": [
+"NAP 2-4-0.0",
+"NAP 2-4-0.0_1E"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAP 2-4-1.0": {
+"VIG": [
+"NAP 2-4-1.0_ED4"
+],
+"DER": [
+"NAP 2-4-1.0",
+"NAP 2-4-1.0_ED2",
+"NAP 2-4-1.0_ED3"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAP 2-4-1.4": {
+"VIG": [
+"NAP 2-4-1.4_ED2"
+],
+"DER": [
+"NAP 2-4-1.4",
+"NAP 2-4-1.4_1M1"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAP 2-4-2.0": {
+"VIG": [
+"NAP 2-4-2.0"
+],
+"DER": [],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAP 2-4-2.1": {
+"VIG": [
+"NAP 2-4-2.1_ED1M1"
+],
+"DER": [
+"NAP 2-4-2.1"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAP 2-4-2.2": {
+"VIG": [
+"NAP 2-4-2.2_ED1"
+],
+"DER": [],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAP 2-4-2.3": {
+"VIG": [
+"NAP 2-4-2.3_ED1"
+],
+"DER": [],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAP 6-2-5.1": {
+"VIG": [
+"NAP 6-2-5.1_ED1M1"
+],
+"DER": [
+"NAP 6-2-5.1"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"ET 03.305.001.4": {
+"VIG": [
+"ET 03.305.001.4_ED1M1M2"
+],
+"DER": [
+"ET 03.305.001.4",
+"ET 03.305.001.4_1M1"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"ET 03.305.010.5": {
+"VIG": [
+"ET 03.305.010.5"
+],
+"DER": [],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAP 0-1-0.0": {
+"VIG": [
+"NAP 0-1-0.0"
+],
+"DER": [],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAP 1-2-0.1": {
+"VIG": [
+"NAP 1-2-0.1_ED6M1"
+],
+"DER": [
+"NAP 1-2-0.1",
+"NAP 1-2-0.1_2",
+"NAP 1-2-0.1_3",
+"NAP 1-2-0.1_4",
+"NAP 1-2-0.1_5",
+"NAP 1-2-0.1_5M1",
+"NAP 1-2-0.1_5M1M2",
+"NAP 1-2-0.1_ED6"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAP 1-2-0.3": {
+"VIG": [
+"NAP 1-2-0.3_2M1"
+],
+"DER": [
+"NAP 1-2-0.3",
+"NAP 1-2-0.3_2"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAP 1-2-0.4": {
+"VIG": [
+"NAP 1-2-0.4_ED1"
+],
+"DER": [],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAP 1-2-2.0": {
+"VIG": [
+"NAP 1-2-2.0_2"
+],
+"DER": [
+"NAP 1-2-2.0"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAP 2-3-0.0": {
+"VIG": [
+"NAP 2-3-0.0_ED2M1M2"
+],
+"DER": [
+"NAP 2-3-0.0",
+"NAP 2-3-0.0_2",
+"NAP 2-3-0.0_ED2M1"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAP 3-0-0.0": {
+"VIG": [
+"NAP 3-0-0.0_2M1"
+],
+"DER": [
+"NAP 3-0-0.0",
+"NAP 3-0-0.0_2"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAP 1-2-4.0": {
+"VIG": [
+"NAP 1-2-4.0_ED1M1"
+],
+"DER": [
+"NAP 1-2-4.0"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAP 2-4-0.2": {
+"VIG": [
+"NAP 2-4-0.2"
+],
+"DER": [],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAP 2-4-1.2": {
+"VIG": [
+"NAP 2-4-1.2"
+],
+"DER": [],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAP 1-2-1.0": {
+"VIG": [
+"NAP 1-2-1.0_ED2"
+],
+"DER": [
+"NAP 1-2-1.0",
+"NAP 1-2-1.0_ED1M1"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAP 2-3-1.0": {
+"VIG": [
+"NAP 2-3-1.0_ED3"
+],
+"DER": [
+"NAP 2-3-1.0",
+"NAP 2-3-1.0_1M1",
+"NAP 2-3-1.0_ED2",
+"NAP 2-3-1.0_ED2M1"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAP 2-4-0.1": {
+"VIG": [
+"NAP 2-4-0.1"
+],
+"DER": [],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAP 2-4-1.1": {
+"VIG": [
+"NAP 2-4-1.1"
+],
+"DER": [],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"ET 03.361.106.2": {
+"VIG": [
+"ET 03.361.106.2_1M1"
+],
+"DER": [
+"ET 03.361.106.2"
+],
+"area": [
+"02. VÍA"
+]
+},
+"ET 03.361.120.3": {
+"VIG": [
+"ET 03.361.120.3"
+],
+"DER": [],
+"area": [
+"02. VÍA"
+]
+},
+"ET 03.361.130.2": {
+"VIG": [
+"ET 03.361.130.2"
+],
+"DER": [],
+"area": [
+"02. VÍA"
+]
+},
+"ET 03.361.141.9": {
+"VIG": [
+"ET 03.361.141.9_ED2"
+],
+"DER": [
+"ET 03.361.141.9",
+"ET 03.361.141.9_1M1"
+],
+"area": [
+"02. VÍA"
+]
+},
+"ET 03.361.700.2": {
+"VIG": [
+"ET 03.361.700.2"
+],
+"DER": [],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-3-5.0": {
+"VIG": [
+"NAV 3-3-5.0"
+],
+"DER": [],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-3-5.3": {
+"VIG": [
+"NAV 3-3-5.3"
+],
+"DER": [],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-5-0.1": {
+"VIG": [
+"NAV 3-5-0.1"
+],
+"DER": [],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-5-1.0": {
+"VIG": [
+"NAV 3-5-1.0"
+],
+"DER": [],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-5-1.1": {
+"VIG": [
+"NAV 3-5-1.1"
+],
+"DER": [],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-6-0.0": {
+"VIG": [
+"NAV 3-6-0.0"
+],
+"DER": [],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-6-0.1": {
+"VIG": [
+"NAV 3-6-0.1"
+],
+"DER": [],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-6-0.9": {
+"VIG": [
+"NAV 3-6-0.9_ED1M1"
+],
+"DER": [
+"NAV 3-6-0.9"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-6-4.8": {
+"VIG": [
+"NAV 3-6-4.8_ED2"
+],
+"DER": [
+"NAV 3-6-4.8"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-6-6.2": {
+"VIG": [
+"NAV 3-6-6.2_2"
+],
+"DER": [
+"NAV 3-6-6.2"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-6-7.1": {
+"VIG": [
+"NAV 3-6-7.1"
+],
+"DER": [],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-7-0.0": {
+"VIG": [
+"NAV 3-7-0.0"
+],
+"DER": [],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-8-1.0": {
+"VIG": [
+"NAV 3-8-1.0"
+],
+"DER": [],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-8-2.0": {
+"VIG": [
+"NAV 3-8-2.0"
+],
+"DER": [],
+"area": [
+"02. VÍA"
+]
+},
+"ET 03.360.004.0": {
+"VIG": [
+"ET 03.360.004.0_ED1M1"
+],
+"DER": [
+"ET 03.360.004.0",
+"ET 03.360.004.0_ED1M1"
+],
+"area": [
+"02. VÍA"
+]
+},
+"ET 03.328.102.3": {
+"VIG": [
+"ET 03.328.102.3"
+],
+"DER": [],
+"area": [
+"02. VÍA"
+]
+},
+"ET 03.360.106.3": {
+"VIG": [
+"ET 03.360.106.3_ED2"
+],
+"DER": [
+"ET 03.360.106.3"
+],
+"area": [
+"02. VÍA"
+]
+},
+"ET 03.360.109.7": {
+"VIG": [
+"ET 03.360.109.7"
+],
+"DER": [],
+"area": [
+"02. VÍA"
+]
+},
+"ET 03.360.119.6": {
+"VIG": [
+"ET 03.360.119.6_ED2"
+],
+"DER": [
+"ET 03.360.119.6"
+],
+"area": [
+"02. VÍA"
+]
+},
+"ET 03.360.155.0": {
+"VIG": [
+"ET 03.360.155.0_ED3"
+],
+"DER": [
+"ET 03.360.155.0_2",
+"ET 03.360.155.0_2M1"
+],
+"area": [
+"02. VÍA"
+]
+},
+"ET 03.360.156.8": {
+"VIG": [
+"ET 03.360.156.8_1M1"
+],
+"DER": [
+"ET 03.360.156.8"
+],
+"area": [
+"02. VÍA"
+]
+},
+"ET 03.360.160.0": {
+"VIG": [
+"ET 03.360.160.0"
+],
+"DER": [],
+"area": [
+"02. VÍA"
+]
+},
+"ET 03.360.161.8": {
+"VIG": [
+"ET 03.360.161.8_ED3"
+],
+"DER": [
+"ET 03.360.161.8",
+"ET 03.360.161.8_2",
+"ET 03.360.161.8_2M1"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-0-3.1": {
+"VIG": [
+"NAV 3-0-3.1"
+],
+"DER": [],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-0-7.0": {
+"VIG": [
+"NAV 3-0-7.0_ED1"
+],
+"DER": [],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-0-8.0": {
+"VIG": [
+"NAV 3-0-8.0_ED1"
+],
+"DER": [],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-3-2.1": {
+"VIG": [
+"NAV 3-3-2.1_ED4"
+],
+"DER": [
+"NAV 3-3-2.1",
+"NAV 3-3-2.1_2",
+"NAV 3-3-2.1_2E",
+"NAV 3-3-2.1_3"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-3-2.6": {
+"VIG": [
+"NAV 3-3-2.6"
+],
+"DER": [],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 0-2-2.1": {
+"VIG": [
+"NAV 0-2-2.1"
+],
+"DER": [],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-0-5.1": {
+"VIG": [
+"NAV 3-0-5.1_ED2M1"
+],
+"DER": [
+"NAV 3-0-5.1",
+"NAV 3-0-5.1_2"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-0-5.2": {
+"VIG": [
+"NAV 3-0-5.2_ED1M1"
+],
+"DER": [
+"NAV 3-0-5.2"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-1-3.7": {
+"VIG": [
+"NAV 7-1-3.7_ED2"
+],
+"DER": [
+"NAV 7-1-3.7",
+"NAV 7-1-3.7_ED1E",
+"NAV 7-1-3.7_ED1EM1"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-1-3.9": {
+"VIG": [
+"NAV 7-1-3.9_ED1M1M2"
+],
+"DER": [
+"NAV 7-1-3.9",
+"NAV 7-1-3.9_ED1M1"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-1-4.2": {
+"VIG": [
+"NAV 7-1-4.2_ED1"
+],
+"DER": [],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-3-7.3": {
+"VIG": [
+"NAV 7-3-7.3"
+],
+"DER": [],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-3-7.4": {
+"VIG": [
+"NAV 7-3-7.4"
+],
+"DER": [],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-3-8.2": {
+"VIG": [
+"NAV 7-3-8.2_ED1M1"
+],
+"DER": [
+"NAV 7-3-8.2"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-5-2.2": {
+"VIG": [
+"NAV 7-5-2.2_ED2"
+],
+"DER": [
+"NAV 7-5-2.2"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-1-3.3": {
+"VIG": [
+"NAV 7-1-3.3_ED1"
+],
+"DER": [],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-1-3.4": {
+"VIG": [
+"NAV 7-1-3.4_ED1M1M2M3"
+],
+"DER": [
+"NAV 7-1-3.4",
+"NAV 7-1-3.4_1M1",
+"NAV 7-1-3.4_1M1M2"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-1-3.5": {
+"VIG": [
+"NAV 7-1-3.5"
+],
+"DER": [],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-1-3.6": {
+"VIG": [
+"NAV 7-1-3.6_ED1ER1"
+],
+"DER": [
+"NAV 7-1-3.6"
+],
+"area": [
+"02. VÍA"
+]
+},
+"ET 03.360.900.9": {
+"VIG": [
+"ET 03.360.900.9_1M1"
+],
+"DER": [
+"ET 03.360.900.9"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-4-3.0": {
+"VIG": [
+"NAV 3-4-3.0_ED2"
+],
+"DER": [
+"NAV 3-4-3.0"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 5-2-0.1": {
+"VIG": [
+"NAV 5-2-0.1_1M1"
+],
+"DER": [
+"NAV 5-2-0.1"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-1-0.7": {
+"VIG": [
+"NAV 7-1-0.7"
+],
+"DER": [],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-1-4.1": {
+"VIG": [
+"NAV 7-1-4.1_ED3M1"
+],
+"DER": [
+"NAV 7-1-4.1",
+"NAV 7-1-4.1_2",
+"NAV 7-1-4.1_2M1",
+"NAV 7-1-4.1_ED3"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-1-6.0": {
+"VIG": [
+"NAV 7-1-6.0_ED1M1"
+],
+"DER": [
+"NAV 7-1-6.0_ED1"
+],
+"area": [
+"02. VÍA"
+]
+},
+"ET 03.360.114.7": {
+"VIG": [
+"ET 03.360.114.7_ED1M1"
+],
+"DER": [
+"ET 03.360.114.7"
+],
+"area": [
+"02. VÍA"
+]
+},
+"ET 03.360.540.3": {
+"VIG": [
+"ET 03.360.540.3_ED3"
+],
+"DER": [
+"ET 03.360.540.3",
+"ET 03.360.540.3_ED2"
+],
+"area": [
+"02. VÍA"
+]
+},
+"ET 03.360.566.8": {
+"VIG": [
+"ET 03.360.566.8_1M1"
+],
+"DER": [
+"ET 03.360.566.8"
+],
+"area": [
+"02. VÍA"
+]
+},
+"ET 03.360.571.8": {
+"VIG": [
+"ET 03.360.571.8_ED7M1"
+],
+"DER": [
+"ET 03.360.571.8_5",
+"ET 03.360.571.8_5E",
+"ET 03.360.571.8_6",
+"ET 03.360.571.8_6M1",
+"ET 03.360.571.8_ED7"
+],
+"area": [
+"02. VÍA"
+]
+},
+"ET 03.360.572.6": {
+"VIG": [
+"ET 03.360.572.6_ED1M1M2"
+],
+"DER": [
+"ET 03.360.572.6",
+"ET 03.360.572.6_ED1M1"
+],
+"area": [
+"02. VÍA"
+]
+},
+"ET 03.360.574.2": {
+"VIG": [
+"ET 03.360.574.2"
+],
+"DER": [],
+"area": [
+"02. VÍA"
+]
+},
+"ET 03.360.578.3": {
+"VIG": [
+"ET 03.360.578.3"
+],
+"DER": [],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-2-5.0": {
+"VIG": [
+"NAV 3-2-5.0"
+],
+"DER": [
+"NAV 3-2-5.0"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-3-2.2": {
+"VIG": [
+"NAV 3-3-2.2"
+],
+"DER": [],
+"area": [
+"02. VÍA"
+]
+},
+"NAE 510": {
+"VIG": [
+"NAE 510"
+],
+"DER": [],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.364.004.6": {
+"VIG": [
+"ET 03.364.004.6_5M1"
+],
+"DER": [
+"ET 03.364.004.6"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.364.008.7": {
+"VIG": [
+"ET 03.364.008.7_1M1"
+],
+"DER": [
+"ET 03.364.008.7"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.364.011.1": {
+"VIG": [
+"ET 03.364.011.1",
+"ET 03.364.011.1_2"
+],
+"DER": [
+"ET 03.364.011.1"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.364.014.5": {
+"VIG": [
+"ET 03.364.014.5"
+],
+"DER": [
+"ET 03.364.014.5"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.364.015.2": {
+"VIG": [
+"ET 03.364.015.2_3"
+],
+"DER": [
+"ET 03.364.015.2",
+"ET 03.364.015.2_2"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.364.016.0": {
+"VIG": [
+"ET 03.364.016.0_3"
+],
+"DER": [
+"ET 03.364.016.0",
+"ET 03.364.016.0_2"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.364.018.6": {
+"VIG": [
+"ET 03.364.018.6_2"
+],
+"DER": [
+"ET 03.364.018.6"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.364.019.4": {
+"VIG": [
+"ET 03.364.019.4"
+],
+"DER": [
+"ET 03.364.019.4"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.364.020.2": {
+"VIG": [
+"ET 03.364.020.2"
+],
+"DER": [],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.364.021.0": {
+"VIG": [
+"ET 03.364.021.0_3"
+],
+"DER": [
+"ET 03.364.021.0",
+"ET 03.364.021.0_2"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.364.022.8": {
+"VIG": [
+"ET 03.364.022.8"
+],
+"DER": [
+"ET 03.364.022.8"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.364.101.0": {
+"VIG": [
+"ET 03.364.101.0"
+],
+"DER": [
+"ET 03.364.101.0",
+"ET 03.364.101.0_1M1",
+"ET 03.364.101.0_2",
+"ET 03.364.101.0_2M1"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.364.102.8": {
+"VIG": [
+"ET 03.364.102.8_2"
+],
+"DER": [
+"ET 03.364.102.8"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.364.103.6": {
+"VIG": [
+"ET 03.364.103.6_1M1"
+],
+"DER": [
+"ET 03.364.103.6"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.364.104.4": {
+"VIG": [
+"ET 03.364.104.4_1M1"
+],
+"DER": [
+"ET 03.364.104.4"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.364.150.7": {
+"VIG": [
+"ET 03.364.150.7_ED3M1"
+],
+"DER": [
+"ET 03.364.150.7",
+"ET 03.364.150.7_2",
+"ET 03.364.150.7_3"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.364.151.5": {
+"VIG": [
+"ET 03.364.151.5_3"
+],
+"DER": [
+"ET 03.364.151.5"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.364.153.1": {
+"VIG": [
+"ET 03.364.153.1_3"
+],
+"DER": [
+"ET 03.364.153.1",
+"ET 03.364.153.1_2"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.364.154.9": {
+"VIG": [
+"ET 03.364.154.9_3"
+],
+"DER": [
+"ET 03.364.154.9",
+"ET 03.364.154.9_2"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.364.155.6": {
+"VIG": [
+"ET 03.364.155.6_2"
+],
+"DER": [
+"ET 03.364.155.6"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.364.156.4": {
+"VIG": [
+"ET 03.364.156.4_1M1"
+],
+"DER": [
+"ET 03.364.156.4"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.364.158.0": {
+"VIG": [
+"ET 03.364.158.0_3"
+],
+"DER": [
+"ET 03.364.158.0",
+"ET 03.364.158.0_2"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.364.159.8": {
+"VIG": [
+"ET 03.364.159.8_2"
+],
+"DER": [
+"ET 03.364.159.8"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.364.160.6": {
+"VIG": [
+"ET 03.364.160.6"
+],
+"DER": [],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.364.161.4": {
+"VIG": [
+"ET 03.364.161.4_2"
+],
+"DER": [
+"ET 03.364.161.4"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.364.162.2": {
+"VIG": [
+"ET 03.364.162.2_2"
+],
+"DER": [
+"ET 03.364.162.2"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.364.163.0": {
+"VIG": [
+"ET 03.364.163.0_2"
+],
+"DER": [
+"ET 03.364.163.0"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.364.164.8": {
+"VIG": [
+"ET 03.364.164.8_2"
+],
+"DER": [
+"ET 03.364.164.8"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.364.165.5": {
+"VIG": [
+"ET 03.364.165.5_2"
+],
+"DER": [
+"ET 03.364.165.5"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.364.170.5": {
+"VIG": [
+"ET 03.364.170.5_1M1"
+],
+"DER": [
+"ET 03.364.170.5"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.364.197.8": {
+"VIG": [
+"ET 03.364.197.8"
+],
+"DER": [],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.364.200.0": {
+"VIG": [
+"ET 03.364.200.0_2"
+],
+"DER": [
+"ET 03.364.200.0"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.364.202.6": {
+"VIG": [
+"ET 03.364.202.6_2M1E"
+],
+"DER": [
+"ET 03.364.202.6",
+"ET 03.364.202.6_2",
+"ET 03.364.202.6_2M1"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.364.203.4": {
+"VIG": [
+"ET 03.364.203.4_2"
+],
+"DER": [
+"ET 03.364.203.4"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.364.204.2": {
+"VIG": [
+"ET 03.364.204.2_1M1"
+],
+"DER": [
+"ET 03.364.204.2"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.364.291.9": {
+"VIG": [
+"ET 03.364.291.9"
+],
+"DER": [
+"ET 03.364.291.9_2",
+"ET 03.364.291.9_3",
+"ET 03.364.291.9_4",
+"ET 03.364.291.9_4M1"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.364.503.7": {
+"VIG": [
+"ET 03.364.503.7_ED3"
+],
+"DER": [
+"ET 03.364.503.7",
+"ET 03.364.503.7_2",
+"ET 03.364.503.7_2M1"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.364.506.0": {
+"VIG": [
+"ET 03.364.506.0"
+],
+"DER": [
+"ET 03.364.506.0_ED1"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"NAE 101": {
+"VIG": [
+"NAE 101"
+],
+"DER": [],
+"area": [
+"03. ENERGÍA"
+]
+},
+"NAE 102": {
+"VIG": [
+"NAE 102"
+],
+"DER": [],
+"area": [
+"03. ENERGÍA"
+]
+},
+"NAE 103": {
+"VIG": [
+"NAE 103"
+],
+"DER": [],
+"area": [
+"03. ENERGÍA"
+]
+},
+"NAE 106": {
+"VIG": [
+"NAE 106_2"
+],
+"DER": [
+"NAE 106"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"NAE 107": {
+"VIG": [
+"NAE 107"
+],
+"DER": [
+"NAE 107",
+"NAE 107_ED2",
+"NAE 107_ED2M1"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"NAE 108": {
+"VIG": [
+"NAE 108_ED2"
+],
+"DER": [
+"NAE 108"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"NAE 110": {
+"VIG": [
+"NAE 110"
+],
+"DER": [
+"NAE 110"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"NAE 111": {
+"VIG": [
+"NAE 111_ED2"
+],
+"DER": [
+"NAE 111"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"NAE 112": {
+"VIG": [
+"NAE 112_ED3M1"
+],
+"DER": [
+"NAE 112",
+"NAE 112_2",
+"NAE 112_3"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"NAE 113": {
+"VIG": [
+"NAE 113"
+],
+"DER": [],
+"area": [
+"03. ENERGÍA"
+]
+},
+"NAE 114": {
+"VIG": [
+"NAE 114"
+],
+"DER": [],
+"area": [
+"03. ENERGÍA"
+]
+},
+"NAE 115": {
+"VIG": [
+"NAE 115"
+],
+"DER": [
+"NAE 115"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"NAE 116": {
+"VIG": [
+"NAE 116_1M1"
+],
+"DER": [
+"NAE 116"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"NAE 117": {
+"VIG": [
+"NAE 117_ED3"
+],
+"DER": [
+"NAE 117",
+"NAE 117_2"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"NAE 118": {
+"VIG": [
+"NAE 118"
+],
+"DER": [],
+"area": [
+"03. ENERGÍA"
+]
+},
+"NAE 119": {
+"VIG": [
+"NAE 119_ED1"
+],
+"DER": [],
+"area": [
+"03. ENERGÍA"
+]
+},
+"NAE 121": {
+"VIG": [
+"NAE 121_ED2"
+],
+"DER": [
+"NAE 121_ED1"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"NAE 122": {
+"VIG": [
+"NAE 122"
+],
+"DER": [],
+"area": [
+"03. ENERGÍA"
+]
+},
+"NAE 201": {
+"VIG": [
+"NAE 201"
+],
+"DER": [],
+"area": [
+"03. ENERGÍA"
+]
+},
+"NAE 300": {
+"VIG": [
+"NAE 300"
+],
+"DER": [
+"NAE 300",
+"NAE 300_1EM1",
+"NAE 300_E",
+"NAE 300_ED2"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"NAE 301": {
+"VIG": [
+"NAE 301_ED2"
+],
+"DER": [
+"NAE 301",
+"NAE 301_1M1"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"NAE 302": {
+"VIG": [
+"NAE 302_ED2"
+],
+"DER": [
+"NAE 302"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"NAE 304": {
+"VIG": [
+"NAE 304"
+],
+"DER": [],
+"area": [
+"03. ENERGÍA"
+]
+},
+"NAE 400": {
+"VIG": [
+"NAE 400_ED1"
+],
+"DER": [],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.359.100.9": {
+"VIG": [
+"ET 03.359.100.9_4M1"
+],
+"DER": [
+"ET 03.359.100.9_2",
+"ET 03.359.100.9_3",
+"ET 03.359.100.9_4"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.359.101.7": {
+"VIG": [
+"ET 03.359.101.7_4M1"
+],
+"DER": [
+"ET 03.359.101.7",
+"ET 03.359.101.7_2",
+"ET 03.359.101.7_3",
+"ET 03.359.101.7_4"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.359.104.1": {
+"VIG": [
+"ET 03.359.104.1_3M1"
+],
+"DER": [
+"ET 03.359.104.1",
+"ET 03.359.104.1_2",
+"ET 03.359.104.1_3"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.359.106.6": {
+"VIG": [
+"ET 03.359.106.6_1M1"
+],
+"DER": [
+"ET 03.359.106.6"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.359.108.2": {
+"VIG": [
+"ET 03.359.108.2"
+],
+"DER": [],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.359.109.0": {
+"VIG": [
+"ET 03.359.109.0_01.10",
+"ET 03.359.109.0_02.10",
+"ET 03.359.109.0_03.10",
+"ET 03.359.109.0_04.10",
+"ET 03.359.109.0_05.10",
+"ET 03.359.109.0_06.10",
+"ET 03.359.109.0_07.10",
+"ET 03.359.109.0_08.10",
+"ET 03.359.109.0_09.10",
+"ET 03.359.109.0_10.10"
+],
+"DER": [],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.359.110.8": {
+"VIG": [
+"ET 03.359.110.8"
+],
+"DER": [],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.359.115.7": {
+"VIG": [
+"ET 03.359.115.7_2M1M2"
+],
+"DER": [
+"ET 03.359.115.7",
+"ET 03.359.115.7_2",
+"ET 03.359.115.7_2M1"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.359.116.5": {
+"VIG": [
+"ET 03.359.116.5_ED3"
+],
+"DER": [
+"ET 03.359.116.5",
+"ET 03.359.116.5_2",
+"ET 03.359.116.5_2E",
+"ET 03.359.116.5_2EM1",
+"ET 03.359.116.5_2EM1M2"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.359.117.3": {
+"VIG": [
+"ET 03.359.117.3_1M1"
+],
+"DER": [
+"ET 03.359.117.3"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.359.121.5": {
+"VIG": [
+"ET 03.359.121.5_2M1M2"
+],
+"DER": [
+"ET 03.359.121.5",
+"ET 03.359.121.5_2M1"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.359.123.1": {
+"VIG": [
+"ET 03.359.123.1_1M1M2E"
+],
+"DER": [
+"ET 03.359.123.1",
+"ET 03.359.123.1_1M1",
+"ET 03.359.123.1_1M1M2"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.359.502.6": {
+"VIG": [
+"ET 03.359.502.6"
+],
+"DER": [],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.359.503.4": {
+"VIG": [
+"ET 03.359.503.4"
+],
+"DER": [],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.359.504.2": {
+"VIG": [
+"ET 03.359.504.2_2M1"
+],
+"DER": [
+"ET 03.359.504.2"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.359.505.9": {
+"VIG": [
+"ET 03.359.505.9_2M1"
+],
+"DER": [
+"ET 03.359.505.9"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.359.507.5": {
+"VIG": [
+"ET 03.359.507.5"
+],
+"DER": [],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.359.508.3": {
+"VIG": [
+"ET 03.359.508.3_1EM1"
+],
+"DER": [
+"ET 03.359.508.3",
+"ET 03.359.508.3_1E"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.359.509.1": {
+"VIG": [
+"ET 03.359.509.1_ED2"
+],
+"DER": [
+"ET 03.359.509.1",
+"ET 03.359.509.1_1M1",
+"ET 03.359.509.1_1M1M2"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.359.510.9": {
+"VIG": [
+"ET 03.359.510.9_1M1"
+],
+"DER": [
+"ET 03.359.510.9"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.359.511.7": {
+"VIG": [
+"ET 03.359.511.7_1M1"
+],
+"DER": [
+"ET 03.359.511.7"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.359.512.5": {
+"VIG": [
+"ET 03.359.512.5"
+],
+"DER": [],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.359.120.7": {
+"VIG": [
+"ET 03.359.120.7_2.9",
+"ET 03.359.120.7_9.9"
+],
+"DER": [],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.359.501.8": {
+"VIG": [
+"ET 03.359.501.8"
+],
+"DER": [],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.363.001.3": {
+"VIG": [
+"ET 03.363.001.3"
+],
+"DER": [],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.365.401.3": {
+"VIG": [
+"ET 03.365.401.3_ED4"
+],
+"DER": [
+"ET 03.365.401.3"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.365.402.1": {
+"VIG": [
+"ET 03.365.402.1"
+],
+"DER": [],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.365.404.7": {
+"VIG": [
+"ET 03.365.404.7"
+],
+"DER": [],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ITS 35": {
+"VIG": [
+"ITS 35"
+],
+"DER": [],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ITS 5": {
+"VIG": [
+"ITS 5"
+],
+"DER": [],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"NAS 141": {
+"VIG": [
+"NAS 141"
+],
+"DER": [],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"NAS 146": {
+"VIG": [
+"NAS 146"
+],
+"DER": [],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"NAS 148": {
+"VIG": [
+"NAS 148"
+],
+"DER": [],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.365.405.4": {
+"VIG": [
+"ET 03.365.405.4_ED3"
+],
+"DER": [
+"ET 03.365.405.4",
+"ET 03.365.405.4_2"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.365.003.7": {
+"VIG": [
+"ET 03.365.003.7_2M1E"
+],
+"DER": [
+"ET 03.365.003.7",
+"ET 03.365.003.7_2",
+"ET 03.365.003.7_2M1"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.365.008.6": {
+"VIG": [
+"ET 03.365.008.6_1M1M2E"
+],
+"DER": [
+"ET 03.365.008.6",
+"ET 03.365.008.6_1M1M2"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.365.009.4": {
+"VIG": [
+"ET 03.365.009.4_ED2M1"
+],
+"DER": [
+"ET 03.365.009.4",
+"ET 03.365.009.4_2"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"NAS 154": {
+"VIG": [
+"NAS 154_ED2M1M2"
+],
+"DER": [
+"NAS 154",
+"NAS 154_1E",
+"NAS 154_2",
+"NAS 154_ED2M1"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"NAS 840": {
+"VIG": [
+"NAS 840_ED2"
+],
+"DER": [],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"NAS 841": {
+"VIG": [
+"NAS 841"
+],
+"DER": [],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.365.006.0": {
+"VIG": [
+"ET 03.365.006.0_3"
+],
+"DER": [],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.365.010.2": {
+"VIG": [
+"ET 03.365.010.2_2M1"
+],
+"DER": [
+"ET 03.365.010.2",
+"ET 03.365.010.2_2"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.365.011.0": {
+"VIG": [
+"ET 03.365.011.0"
+],
+"DER": [
+"ET 03.365.011.0",
+"ET 03.365.011.0_1M1",
+"ET 03.365.011.0_ED2"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.365.310.6": {
+"VIG": [
+"ET 03.365.310.6_ED3M1"
+],
+"DER": [
+"ET 03.365.310.6_2",
+"ET 03.365.310.6_3"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.365.311.4": {
+"VIG": [
+"ET 03.365.311.4"
+],
+"DER": [],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.365.500.2": {
+"VIG": [
+"ET 03.365.500.2"
+],
+"DER": [],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.365.501.0": {
+"VIG": [
+"ET 03.365.501.0"
+],
+"DER": [],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.365.502.8": {
+"VIG": [
+"ET 03.365.502.8_ED2M1"
+],
+"DER": [
+"ET 03.365.502.8",
+"ET 03.365.502.8_ED2"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.365.530.9": {
+"VIG": [
+"ET 03.365.530.9"
+],
+"DER": [],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"NAG 0-8-5.0": {
+"VIG": [
+"NAG 0-8-5.0_ED1M1M2"
+],
+"DER": [
+"NAG 0-8-5.0_ED1",
+"NAG 0-8-5.0_ED1M1"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"NAG 5-0-1.1": {
+"VIG": [
+"NAG 5-0-1.1_ED3"
+],
+"DER": [
+"NAG 5-0-1.1_ED2M1"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"NRS 08": {
+"VIG": [
+"NRS 08"
+],
+"DER": [],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.354.006.3": {
+"VIG": [
+"ET 03.354.006.3_6"
+],
+"DER": [
+"ET 03.354.006.3_1",
+"ET 03.354.006.3_2",
+"ET 03.354.006.3_4",
+"ET 03.354.006.3_5"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.354.019.6": {
+"VIG": [
+"ET 03.354.019.6_2"
+],
+"DER": [
+"ET 03.354.019.6"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.365.052.4": {
+"VIG": [
+"ET 03.365.052.4_ED3"
+],
+"DER": [
+"ET 03.365.052.4",
+"ET 03.365.052.4_1E",
+"ET 03.365.052.4_2"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN",
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.365.055.7": {
+"VIG": [
+"ET 03.365.055.7"
+],
+"DER": [
+"ET 03.365.055.7",
+"ET 03.365.055.7_2",
+"ET 03.365.055.7_2E"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.365.056.5": {
+"VIG": [
+"ET 03.365.056.5_ED1"
+],
+"DER": [],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.365.064.9": {
+"VIG": [
+"ET 03.365.064.9_ED1"
+],
+"DER": [],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.365.065.6": {
+"VIG": [
+"ET 03.365.065.6"
+],
+"DER": [],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.365.200.9": {
+"VIG": [
+"ET 03.365.200.9_2"
+],
+"DER": [
+"ET 03.365.200.9"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.365.305.6": {
+"VIG": [
+"ET 03.365.305.6"
+],
+"DER": [
+"ET 03.365.305.6"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.365.511.9": {
+"VIG": [
+"ET 03.365.511.9_1"
+],
+"DER": [
+"ET 03.365.511.9"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.365.514.3": {
+"VIG": [
+"ET 03.365.514.3"
+],
+"DER": [],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.365.535.8": {
+"VIG": [
+"ET 03.365.535.8"
+],
+"DER": [],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.365.537.4": {
+"VIG": [
+"ET 03.365.537.4"
+],
+"DER": [],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.365.940.0": {
+"VIG": [
+"ET 03.365.940.0"
+],
+"DER": [],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.365.941.8": {
+"VIG": [
+"ET 03.365.941.8_ED1E"
+],
+"DER": [
+"ET 03.365.941.8"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"NAG 0-3-1.0": {
+"VIG": [
+"NAG 0-3-1.0"
+],
+"DER": [],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"NAS 690": {
+"VIG": [
+"NAS 690"
+],
+"DER": [],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"NRS 7-3-0.0": {
+"VIG": [
+"NRS 7-3-0.0."
+],
+"DER": [],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.365.552.3": {
+"VIG": [
+"ET 03.365.552.3_ED1"
+],
+"DER": [],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"NAS 811": {
+"VIG": [
+"NAS 811_ED3"
+],
+"DER": [
+"NAS 811",
+"NAS 811_ED2"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"NAS 812": {
+"VIG": [
+"NAS 812"
+],
+"DER": [
+"NAS 812"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"NAS 813": {
+"VIG": [
+"NAS 813"
+],
+"DER": [],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"NAS 814": {
+"VIG": [
+"NAS 814"
+],
+"DER": [],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"NAS 816": {
+"VIG": [
+"NAS 816_ED1M1"
+],
+"DER": [
+"NAS 816_ED1"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"NAS 818": {
+"VIG": [
+"NAS 818"
+],
+"DER": [],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"NAS 819": {
+"VIG": [
+"NAS 819"
+],
+"DER": [],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"NAS 830": {
+"VIG": [
+"NAS 830_ED1M1"
+],
+"DER": [
+"NAS 830"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"NAS 831": {
+"VIG": [
+"NAS 831_ED2"
+],
+"DER": [
+"NAS 831"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"NAS 908": {
+"VIG": [
+"NAS 908_ED1"
+],
+"DER": [],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"NRS 01": {
+"VIG": [
+"NRS 01"
+],
+"DER": [],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"NRS 02": {
+"VIG": [
+"NRS 02"
+],
+"DER": [],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.366.100.0": {
+"VIG": [
+"ET 03.366.100.0_1M1M2"
+],
+"DER": [
+"ET 03.366.100.0",
+"ET 03.366.100.0_1M1"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.366.102.6": {
+"VIG": [
+"ET 03.366.102.6"
+],
+"DER": [],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.366.103.4": {
+"VIG": [
+"ET 03.366.103.4"
+],
+"DER": [],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.366.400.4": {
+"VIG": [
+"ET 03.366.400.4"
+],
+"DER": [],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.366.401.2": {
+"VIG": [
+"ET 03.366.401.2"
+],
+"DER": [],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.366.403.8": {
+"VIG": [
+"ET 03.366.403.8"
+],
+"DER": [],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.366.411.1": {
+"VIG": [
+"ET 03.366.411.1"
+],
+"DER": [],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.366.412.9": {
+"VIG": [
+"ET 03.366.412.9"
+],
+"DER": [],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.366.423.6": {
+"VIG": [
+"ET 03.366.423.6"
+],
+"DER": [],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.366.950.8": {
+"VIG": [
+"ET 03.366.950.8"
+],
+"DER": [],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.366.951.6": {
+"VIG": [
+"ET 03.366.951.6"
+],
+"DER": [],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.366.952.4": {
+"VIG": [
+"ET 03.366.952.4"
+],
+"DER": [],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.366.953.2": {
+"VIG": [
+"ET 03.366.953.2"
+],
+"DER": [],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.399.001.1": {
+"VIG": [
+"ET 03.399.001.1_2"
+],
+"DER": [
+"ET 03.399.001.1"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.399.003.7": {
+"VIG": [
+"ET 03.399.003.7"
+],
+"DER": [],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.399.006.0": {
+"VIG": [
+"ET 03.399.006.0_ED2"
+],
+"DER": [
+"ET 03.399.006.0",
+"ET 03.399.006.0_1M1"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.399.007.8": {
+"VIG": [
+"ET 03.399.007.8_ED2"
+],
+"DER": [
+"ET 03.399.007.8"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.399.008.6": {
+"VIG": [
+"ET 03.399.008.6_ED2"
+],
+"DER": [
+"ET 03.399.008.6"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"NAPS 001": {
+"VIG": [
+"NAPS 001_ED2"
+],
+"DER": [
+"NAPS 001"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.366.304.8": {
+"VIG": [
+"ET 03.366.304.8"
+],
+"DER": [],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.366.305.5": {
+"VIG": [
+"ET 03.366.305.5"
+],
+"DER": [],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.366.306.3": {
+"VIG": [
+"ET 03.366.306.3"
+],
+"DER": [],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.366.404.6": {
+"VIG": [
+"ET 03.366.404.6"
+],
+"DER": [],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.366.405.3": {
+"VIG": [
+"ET 03.366.405.3"
+],
+"DER": [],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.366.406.1": {
+"VIG": [
+"ET 03.366.406.1"
+],
+"DER": [],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.366.407.9": {
+"VIG": [
+"ET 03.366.407.9"
+],
+"DER": [],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.366.409.5": {
+"VIG": [
+"ET 03.366.409.5"
+],
+"DER": [],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.366.415.2": {
+"VIG": [
+"ET 03.366.415.2"
+],
+"DER": [],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.366.416.0": {
+"VIG": [
+"ET 03.366.416.0"
+],
+"DER": [],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.366.740.3": {
+"VIG": [
+"ET 03.366.740.3"
+],
+"DER": [],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.366.751.0": {
+"VIG": [
+"ET 03.366.751.0_ED5M1M2M3"
+],
+"DER": [
+"ET 03.366.751.0_4",
+"ET 03.366.751.0_5",
+"ET 03.366.751.0_5M1",
+"ET 03.366.751.0_5M1M2"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.366.752.8": {
+"VIG": [
+"ET 03.366.752.8_ED1M1"
+],
+"DER": [
+"ET 03.366.752.8"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.366.755.1": {
+"VIG": [
+"ET 03.366.755.1"
+],
+"DER": [],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.366.756.9": {
+"VIG": [
+"ET 03.366.756.9_ED3"
+],
+"DER": [
+"ET 03.366.756.9",
+"ET 03.366.756.9_2"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.366.780.9": {
+"VIG": [
+"ET 03.366.780.9_7M1"
+],
+"DER": [
+"ET 03.366.780.9_4",
+"ET 03.366.780.9_5",
+"ET 03.366.780.9_6",
+"ET 03.366.780.9_6M1",
+"ET 03.366.780.9_6M1M2",
+"ET 03.366.780.9_7"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.366.781.7": {
+"VIG": [
+"ET 03.366.781.7_ED1"
+],
+"DER": [],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"NAT 206": {
+"VIG": [
+"NAT 206"
+],
+"DER": [],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"NAT 300": {
+"VIG": [
+"NAT 300"
+],
+"DER": [],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"NAT 307": {
+"VIG": [
+"NAT 307"
+],
+"DER": [],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"NAT 309": {
+"VIG": [
+"NAT 309"
+],
+"DER": [],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"NAT 401": {
+"VIG": [
+"NAT 401"
+],
+"DER": [],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"NAT 405": {
+"VIG": [
+"NAT 405_2"
+],
+"DER": [
+"NAT 405"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"NAT 406": {
+"VIG": [
+"NAT 406"
+],
+"DER": [],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"NAT 701": {
+"VIG": [
+"NAT 701"
+],
+"DER": [],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"NAT 707": {
+"VIG": [
+"NAT 707"
+],
+"DER": [],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"NAT 712": {
+"VIG": [
+"NAT 712"
+],
+"DER": [],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"NAT 714": {
+"VIG": [
+"NAT 714"
+],
+"DER": [],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"NAT 716": {
+"VIG": [
+"NAT 716"
+],
+"DER": [],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"NAT 730": {
+"VIG": [
+"NAT 730_3"
+],
+"DER": [
+"NAT 730"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"NAT 734": {
+"VIG": [
+"NAT 734"
+],
+"DER": [],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"NAT 760": {
+"VIG": [
+"NAT 760"
+],
+"DER": [],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.366.101.8": {
+"VIG": [
+"ET 03.366.101.8"
+],
+"DER": [
+"ET 03.366.101.8",
+"ET 03.366.101.8_1M1"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.366.408.7": {
+"VIG": [
+"ET 03.366.408.7"
+],
+"DER": [],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.366.413.7": {
+"VIG": [
+"ET 03.366.413.7"
+],
+"DER": [],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.366.510.0": {
+"VIG": [
+"ET 03.366.510.0"
+],
+"DER": [],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"NAT 105": {
+"VIG": [
+"NAT 105"
+],
+"DER": [
+"NAT 105"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"NAG 4-0-0.0": {
+"VIG": [
+"NAG 4-0-0.0_ED2"
+],
+"DER": [
+"NAG 4-0-0.0"
+],
+"area": [
+"07. GENERAL"
+]
+},
+"NAG 2-0-1.0": {
+"VIG": [
+"NAG 2-0-1.0_1E"
+],
+"DER": [
+"NAG 2-0-1.0"
+],
+"area": [
+"07. GENERAL"
+]
+},
+"NAG 5-2-0.0": {
+"VIG": [
+"NAG 5-2-0.0_ED1M1"
+],
+"DER": [
+"NAG 5-2-0.0"
+],
+"area": [
+"07. GENERAL"
+]
+},
+"NAG 1-1-0.0": {
+"VIG": [
+"NAG 1-1-0.0"
+],
+"DER": [],
+"area": [
+"07. GENERAL"
+]
+},
+"NAG 1-1-1.0": {
+"VIG": [
+"NAG 1-1-1.0_ED1M1"
+],
+"DER": [
+"NAG 1-1-1.0_ED1"
+],
+"area": [
+"07. GENERAL"
+]
+},
+"NAG 3-0-2.0": {
+"VIG": [
+"NAG 3-0-2.0"
+],
+"DER": [
+"NAG 3-0-2.0",
+"NAG 3-0-2.0_1M1",
+"NAG 3-0-2.0_1M1M2",
+"NAG 3-0-2.0_ED2",
+"NAG 3-0-2.0_ED2M1"
+],
+"area": [
+"07. GENERAL"
+]
+},
+"NAG 5-0-1.0": {
+"VIG": [
+"NAG 5-0-1.0_ED2"
+],
+"DER": [
+"NAG 5-0-1.0",
+"NAG 5-0-1.0_ED1M1",
+"NAG 5-0-1.0_ED1M1M2"
+],
+"area": [
+"07. GENERAL"
+]
+},
+"NAG 5-0-2.0": {
+"VIG": [
+"NAG 5-0-2.0_ED2"
+],
+"DER": [
+"NAG 5-0-2.0"
+],
+"area": [
+"07. GENERAL"
+]
+},
+"NAG 1-2-0.0": {
+"VIG": [
+"NAG 1-2-0.0_ED2"
+],
+"DER": [
+"NAG 1-2-0.0"
+],
+"area": [
+"07. GENERAL"
+]
+},
+"NAG 5-1-0.0": {
+"VIG": [
+"NAG 5-1-0.0_ED2"
+],
+"DER": [
+"NAG 5-1-0.0"
+],
+"area": [
+"07. GENERAL"
+]
+},
+"NAG 1-0-1.0": {
+"VIG": [
+"NAG 1-0-1.0"
+],
+"DER": [
+"NAG 1-0-1.0",
+"NAG 1-0-1.0_2",
+"NAG 1-0-1.0_2M1"
+],
+"area": [
+"07. GENERAL"
+]
+},
+"NAG 3-0-0.0": {
+"VIG": [
+"NAG 3-0-0.0"
+],
+"DER": [
+"NAG 3-0-0.0",
+"NAG 3-0-0.0_1M1",
+"NAG 3-0-0.0_1M1M2",
+"NAG 3-0-0.0_ED2",
+"NAG 3-0-0.0_ED2M1"
+],
+"area": [
+"07. GENERAL"
+]
+},
+"NAG 3-0-0.1": {
+"VIG": [
+"NAG 3-0-0.1_1M1"
+],
+"DER": [
+"NAG 3-0-0.1"
+],
+"area": [
+"07. GENERAL"
+]
+},
+"NAG 2-4-0.0": {
+"VIG": [
+"NAG 2-4-0.0_ED1"
+],
+"DER": [],
+"area": [
+"07. GENERAL"
+]
+},
+"NAG 2-4-1.1": {
+"VIG": [
+"NAG 2-4-1.1_ED1"
+],
+"DER": [],
+"area": [
+"07. GENERAL"
+]
+},
+"NAG 2-4-1.2": {
+"VIG": [
+"NAG 2-4-1.2"
+],
+"DER": [
+"NAG 2-4-1.2_ED1"
+],
+"area": [
+"07. GENERAL"
+]
+},
+"NAG 2-4-1.3": {
+"VIG": [
+"NAG 2-4-1.3"
+],
+"DER": [
+"NAG 2-4-1.3_ED1"
+],
+"area": [
+"07. GENERAL"
+]
+},
+"NAG 2-4-1.4": {
+"VIG": [
+"NAG 2-4-1.4_ED1"
+],
+"DER": [],
+"area": [
+"07. GENERAL"
+]
+},
+"NAG 2-4-1.6": {
+"VIG": [
+"NAG 2-4-1.6_ED1"
+],
+"DER": [],
+"area": [
+"07. GENERAL"
+]
+},
+"NAG 2-4-1.7": {
+"VIG": [
+"NAG 2-4-1.7_ED1"
+],
+"DER": [],
+"area": [
+"07. GENERAL"
+]
+},
+"NAG 2-4-2.0": {
+"VIG": [
+"NAG 2-4-2.0_ED1"
+],
+"DER": [],
+"area": [
+"07. GENERAL"
+]
+},
+"NAG 2-4-3.1": {
+"VIG": [
+"NAG 2-4-3.1_ED1"
+],
+"DER": [],
+"area": [
+"07. GENERAL"
+]
+},
+"NAG 2-4-3.2": {
+"VIG": [
+"NAG 2-4-3.2_ED1"
+],
+"DER": [],
+"area": [
+"07. GENERAL"
+]
+},
+"NAG 2-4-3.3": {
+"VIG": [
+"NAG 2-4-3.3_ED1"
+],
+"DER": [],
+"area": [
+"07. GENERAL"
+]
+},
+"NAG 2-4-4.4": {
+"VIG": [
+"NAG 2-4-4.4_ED2"
+],
+"DER": [
+"NAG 2-4-4.4_ED1"
+],
+"area": [
+"07. GENERAL"
+]
+},
+"NAG 2-4-5.1": {
+"VIG": [
+"NAG 2-4-5.1_ED1"
+],
+"DER": [],
+"area": [
+"07. GENERAL"
+]
+},
+"NAG 2-4-5.3": {
+"VIG": [
+"NAG 2-4-5.3_ED1"
+],
+"DER": [],
+"area": [
+"07. GENERAL"
+]
+},
+"NAG 2-4-6.0": {
+"VIG": [
+"NAG 2-4-6.0_ED1"
+],
+"DER": [],
+"area": [
+"07. GENERAL"
+]
+},
+"IGP 6": {
+"VIG": [
+"IGP-6"
+],
+"DER": [],
+"area": [
+"07. GENERAL"
+]
+},
+"NAG 3-0-1.0": {
+"VIG": [
+"NAG 3-0-1.0"
+],
+"DER": [],
+"area": [
+"07. GENERAL"
+]
+},
+"NAG 4-0-0.1": {
+"VIG": [
+"NAG 4-0-0.1_ED1"
+],
+"DER": [],
+"area": [
+"07. GENERAL"
+]
+},
+"NAG 4-0-0.2": {
+"VIG": [
+"NAG 4-0-0.2"
+],
+"DER": [],
+"area": [
+"07. GENERAL"
+]
+},
+"NAG 4-0-1.0": {
+"VIG": [
+"NAG 4-0-1.0_ED1"
+],
+"DER": [],
+"area": [
+"07. GENERAL"
+]
+},
+"NAG 4-0-3.0": {
+"VIG": [
+"NAG 4-0-3.0_ED1"
+],
+"DER": [],
+"area": [
+"07. GENERAL"
+]
+},
+"NAG 1-2-1.1": {
+"VIG": [
+"NAG 1-2-1.1_ED4M1"
+],
+"DER": [
+"NAG 1-2-1.1_ED4"
+],
+"area": [
+"07. GENERAL"
+]
+},
+"NAG 7-0-0.0": {
+"VIG": [
+"NAG 7-0-0.0_ED2"
+],
+"DER": [
+"NAG 7-0-0.0"
+],
+"area": [
+"07. GENERAL"
+]
+},
+"NAG 6-1-0.0": {
+"VIG": [
+"NAG 6-1-0.0_ED1EM1"
+],
+"DER": [
+"NAG 6-1-0.0_ED1",
+"NAG 6-1-0.0_ED1E"
+],
+"area": [
+"07. GENERAL"
+]
+},
+"PAV 01 01.01.000": {
+"VIG": [
+"PAV 01_01.01.000_ED2M1"
+],
+"DER": [
+"PAV 01_01.01.000_ED1",
+"PAV 01_01.01.000_ED1M1",
+"PAV 01_01.01.000_ED1M1M2",
+"PAV 01_01.01.000_ED1M1M2M3",
+"PAV 01_01.01.000_ED2"
+],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 01 01.01.001": {
+"VIG": [
+"PAV 01_01.01.001_ED1M1M2"
+],
+"DER": [
+"PAV 01_01.01.001_ED1",
+"PAV 01_01.01.001_ED1M1"
+],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 01 01.01.002": {
+"VIG": [
+"PAV 01_01.01.002_ED1M1M2"
+],
+"DER": [
+"PAV 01_01.01.002_ED1",
+"PAV 01_01.01.002_ED1M1"
+],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 01 01.01.003": {
+"VIG": [
+"PAV 01_01.01.003_ED1M1M2"
+],
+"DER": [
+"PAV 01_01.01.003_ED1",
+"PAV 01_01.01.003_ED1M1"
+],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 01 01.01.004": {
+"VIG": [
+"PAV 01_01.01.004_ED1M1M2"
+],
+"DER": [
+"PAV 01_01.01.004_ED1",
+"PAV 01_01.01.004_ED1M1"
+],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 01 01.01.005": {
+"VIG": [
+"PAV 01_01.01.005_ED1"
+],
+"DER": [],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 01 01.01.006": {
+"VIG": [
+"PAV 01_01.01.006_ED1"
+],
+"DER": [],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 01 01.01.007": {
+"VIG": [
+"PAV 01_01.01.007_ED1"
+],
+"DER": [],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 01 01.01.008": {
+"VIG": [
+"PAV 01_01.01.008_ED1"
+],
+"DER": [],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 01 01.02.000": {
+"VIG": [
+"PAV 01_01.02.000_ED2"
+],
+"DER": [
+"PAV 01_01.02.000_ED1",
+"PAV 01_01.02.000_ED1M1",
+"PAV 01_01.02.000_ED1M1M2",
+"PAV 01_01.02.000_ED1M1M2M3"
+],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 01 01.02.001": {
+"VIG": [
+"PAV 01_01.02.001"
+],
+"DER": [
+"PAV 01_01.02.001_ED1",
+"PAV 01_01.02.001_ED1M1",
+"PAV 01_01.02.001_ED1M1M2"
+],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 01 01.02.002": {
+"VIG": [
+"PAV 01_01.02.002_ED1M1M2"
+],
+"DER": [
+"PAV 01_01.02.002_ED1",
+"PAV 01_01.02.002_ED1M1"
+],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 01 01.02.003": {
+"VIG": [
+"PAV 01_01.02.003_ED1M1M2"
+],
+"DER": [
+"PAV 01_01.02.003_ED1",
+"PAV 01_01.02.003_ED1M1"
+],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 01 01.03.000": {
+"VIG": [
+"PAV 01_01.03.000_ED2"
+],
+"DER": [
+"PAV 01_01.03.000_ED1",
+"PAV 01_01.03.000_ED1M1",
+"PAV 01_01.03.000_ED1M1M2",
+"PAV 01_01.03.000_ED1M1M2M3"
+],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 01 01.03.002": {
+"VIG": [
+"PAV 01_01.03.002_ED1M1M2"
+],
+"DER": [
+"PAV 01_01.03.002_ED1",
+"PAV 01_01.03.002_ED1M1"
+],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 01 01.04.000": {
+"VIG": [
+"PAV 01_01.04.000_ED1M1M2"
+],
+"DER": [
+"PAV 01_01.04.000",
+"PAV 01_01.04.000_ED1M1"
+],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 01 01.04.001": {
+"VIG": [
+"PAV 01_01.04.001_ED1M1"
+],
+"DER": [
+"PAV 01_01.04.001"
+],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 01 01.04.002": {
+"VIG": [
+"PAV 01_01.04.002_ED1M1"
+],
+"DER": [
+"PAV 01_01.04.002"
+],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 01 01.04.004": {
+"VIG": [
+"PAV 01_01.04.004_ED1M1"
+],
+"DER": [
+"PAV 01_01.04.004"
+],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 01 01.05.000": {
+"VIG": [
+"PAV 01_01.05.000_ED2"
+],
+"DER": [
+"PAV 01_01.05.000",
+"PAV 01_01.05.000_ED1M1",
+"PAV 01_01.05.000_ED1M1M2",
+"PAV 01_01.05.000_ED1M1M2M3"
+],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 01 01.06.000": {
+"VIG": [
+"PAV 01_01.06.000_ED1M1M2M3"
+],
+"DER": [
+"PAV 01_01.06.000_ED1",
+"PAV 01_01.06.000_ED1M1",
+"PAV 01_01.06.000_ED1M1M2"
+],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 01 01.07.000": {
+"VIG": [
+"PAV 01_01.07.000_ED1"
+],
+"DER": [],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 01 02.01.001": {
+"VIG": [
+"PAV 01_02.01.001_ED1M1M2"
+],
+"DER": [
+"PAV 01_02.01.001_ED1",
+"PAV 01_02.01.001_ED1M1"
+],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 01 02.01.002": {
+"VIG": [
+"PAV 01_02.01.002_ED1M1"
+],
+"DER": [
+"PAV 01_02.01.002_ED1"
+],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 01 02.01.003": {
+"VIG": [
+"PAV 01_02.01.003_ED1M1"
+],
+"DER": [
+"PAV 01_02.01.003_ED1"
+],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 01 02.01.004": {
+"VIG": [
+"PAV 01_02.01.004_ED1M1"
+],
+"DER": [
+"PAV 01_02.01.004_ED1"
+],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 01 02.01.005": {
+"VIG": [
+"PAV 01_02.01.005_ED1M1"
+],
+"DER": [
+"PAV 01_02.01.005"
+],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 01 03.01.001": {
+"VIG": [
+"PAV 01_03.01.001_ED1M1"
+],
+"DER": [
+"PAV 01_03.01.001_ED1"
+],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 01 03.01.002": {
+"VIG": [
+"PAV 01_03.01.002_ED1M1"
+],
+"DER": [
+"PAV 01_03.01.002_ED1"
+],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 01 03.01.003": {
+"VIG": [
+"PAV 01_03.01.003_ED1M1"
+],
+"DER": [
+"PAV 01_03.01.003_ED1"
+],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 01 03.01.004": {
+"VIG": [
+"PAV 01_03.01.004_ED1M1"
+],
+"DER": [
+"PAV 01_03.01.004_ED1"
+],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 01 03.01.005": {
+"VIG": [
+"PAV 01_03.01.005_ED1M1"
+],
+"DER": [
+"PAV 01_03.01.005_ED1"
+],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 01 03.02.001": {
+"VIG": [
+"PAV 01_03.02.001_ED1"
+],
+"DER": [],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 01 03.02.002": {
+"VIG": [
+"PAV 01_03.02.002_ED1"
+],
+"DER": [],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 01 03.02.003": {
+"VIG": [
+"PAV 01_03.02.003_ED1"
+],
+"DER": [],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 01 03.02.004": {
+"VIG": [
+"PAV 01_03.02.004_ED1"
+],
+"DER": [],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 01 03.02.005": {
+"VIG": [
+"PAV 01_03.02.005_ED1"
+],
+"DER": [],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 01 04.01.001": {
+"VIG": [
+"PAV 01_04.01.001_ED2"
+],
+"DER": [
+"PAV 01_04.01.001_ED1",
+"PAV 01_04.01.001_ED1M1",
+"PAV 01_04.01.001_ED1M1M2",
+"PAV 01_04.01.001_ED1M1M2M3"
+],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 01 04.01.002": {
+"VIG": [
+"PAV 01_04.01.002_ED2"
+],
+"DER": [
+"PAV 01_04.01.002_ED1",
+"PAV 01_04.01.002_ED1M1",
+"PAV 01_04.01.002_ED1M1M2",
+"PAV 01_04.01.002_ED1M1M2M3"
+],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 01 04.01.003": {
+"VIG": [
+"PAV 01_04.01.003_ED1"
+],
+"DER": [],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 01 04.01.004": {
+"VIG": [
+"PAV 01_04.01.004_ED1"
+],
+"DER": [],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 01 05.01.001": {
+"VIG": [
+"PAV 01_05.01.001_ED1M1"
+],
+"DER": [
+"PAV 01_05.01.001"
+],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 01 05.01.002": {
+"VIG": [
+"PAV 01_05.01.002_ED1M1"
+],
+"DER": [
+"PAV 01_05.01.002"
+],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 01 05.01.003": {
+"VIG": [
+"PAV 01_05.01.003_ED1M1"
+],
+"DER": [
+"PAV 01_05.01.003"
+],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 01 06.01.001": {
+"VIG": [
+"PAV 01_06.01.001_ED1M1M2M3"
+],
+"DER": [
+"PAV 01_06.01.001_ED1",
+"PAV 01_06.01.001_ED1M1",
+"PAV 01_06.01.001_ED1M1M2"
+],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 01 06.01.002": {
+"VIG": [
+"PAV 01_06.01.002_ED1M1M2M3"
+],
+"DER": [
+"PAV 01_06.01.002_ED1",
+"PAV 01_06.01.002_ED1M1",
+"PAV 01_06.01.002_ED1M1M2"
+],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 01 06.01.003": {
+"VIG": [
+"PAV 01_06.01.003_ED1M1M2M3"
+],
+"DER": [
+"PAV 01_06.01.003_ED1",
+"PAV 01_06.01.003_ED1M1",
+"PAV 01_06.01.003_ED1M1M2"
+],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 01 06.01.004": {
+"VIG": [
+"PAV 01_06.01.004_ED1M1M2M3"
+],
+"DER": [
+"PAV 01_06.01.004_ED1",
+"PAV 01_06.01.004_ED1M1",
+"PAV 01_06.01.004_ED1M1M2"
+],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 01 06.01.005": {
+"VIG": [
+"PAV 01_06.01.005_ED1M1M2M3"
+],
+"DER": [
+"PAV 01_06.01.005_ED1",
+"PAV 01_06.01.005_ED1M1",
+"PAV 01_06.01.005_ED1M1M2"
+],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 01 06.01.006": {
+"VIG": [
+"PAV 01_06.01.006_ED1M1M2M3"
+],
+"DER": [
+"PAV 01_06.01.006_ED1",
+"PAV 01_06.01.006_ED1M1",
+"PAV 01_06.01.006_ED1M1M2"
+],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 01 06.01.007": {
+"VIG": [
+"PAV 01_06.01.007_ED1M1M2"
+],
+"DER": [
+"PAV 01_06.01.007_ED1",
+"PAV 01_06.01.007_ED1M1"
+],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 01 06.01.008": {
+"VIG": [
+"PAV 01_06.01.008_ED1"
+],
+"DER": [],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 01 06.01.009": {
+"VIG": [
+"PAV 01_06.01.009_ED1"
+],
+"DER": [],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 01 06.02.001": {
+"VIG": [
+"PAV 01_06.02.001_ED1M1M2M3"
+],
+"DER": [
+"PAV 01_06.02.001_ED1",
+"PAV 01_06.02.001_ED1M1",
+"PAV 01_06.02.001_ED1M1M2"
+],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 01 07.01.001": {
+"VIG": [
+"PAV 01_07.01.001_ED1M1"
+],
+"DER": [
+"PAV 01_07.01.001_ED1"
+],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 02 01.01.001": {
+"VIG": [
+"PAV 02_01.01.001_ED2"
+],
+"DER": [
+"PAV 02_01.01.001_ED1",
+"PAV 02_01.01.001_ED1M1",
+"PAV 02_01.01.001_ED1M1M2",
+"PAV 02_01.01.001_ED1M1M2M3"
+],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 02 01.01.002": {
+"VIG": [
+"PAV 02_01.01.002_ED2"
+],
+"DER": [
+"PAV 02_01.01.002_ED1",
+"PAV 02_01.01.002_ED1M1",
+"PAV 02_01.01.002_ED1M1M2",
+"PAV 02_01.01.002_ED1M1M2M3",
+"PAV 02_01.01.002_ED1M1M2M3ERR"
+],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 02 01.01.003": {
+"VIG": [
+"PAV 02_01.01.003_ED1M1M2M3"
+],
+"DER": [
+"PAV 02_01.01.003_ED1",
+"PAV 02_01.01.003_ED1M1",
+"PAV 02_01.01.003_ED1M1M2"
+],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 02 01.01.004": {
+"VIG": [
+"PAV 02_01.01.004_ED2"
+],
+"DER": [
+"PAV 02_01.01.004_ED1",
+"PAV 02_01.01.004_ED1M1",
+"PAV 02_01.01.004_ED1M1M2",
+"PAV 02_01.01.004_ED1M1M2M3"
+],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 02 01.01.005": {
+"VIG": [
+"PAV 02_01.01.005_ED1M1M2M3"
+],
+"DER": [
+"PAV 02_01.01.005_ED1",
+"PAV 02_01.01.005_ED1M1",
+"PAV 02_01.01.005_ED1M1M2"
+],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 02 01.01.006": {
+"VIG": [
+"PAV 02_01.01.006_ED2"
+],
+"DER": [
+"PAV 02_01.01.006_ED1",
+"PAV 02_01.01.006_ED1M1",
+"PAV 02_01.01.006_ED1M1M2",
+"PAV 02_01.01.006_ED1M1M2M3"
+],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 02 01.01.007": {
+"VIG": [
+"PAV 02_01.01.007_ED1M1"
+],
+"DER": [
+"PAV 02_01.01.007_ED1"
+],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 02 01.01.008": {
+"VIG": [
+"PAV 02_01.01.008"
+],
+"DER": [],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 02 01.01.009": {
+"VIG": [
+"PAV 02_01.01.009"
+],
+"DER": [],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 02 01.01.105": {
+"VIG": [
+"PAV 02_01.01.105_ED1M1M2M3"
+],
+"DER": [
+"PAV 02_01.01.105_ED1",
+"PAV 02_01.01.105_ED1M1",
+"PAV 02_01.01.105_ED1M1M2"
+],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 02 01.02.001": {
+"VIG": [
+"PAV 02_01.02.001"
+],
+"DER": [
+"PAV 02_01.02.001_ED1",
+"PAV 02_01.02.001_ED1M1",
+"PAV 02_01.02.001_ED1M1M2",
+"PAV 02_01.02.001_ED1M1M2M3",
+"PAV 02_01.02.001_ED2"
+],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 02 01.02.002": {
+"VIG": [
+"PAV 02_01.02.002"
+],
+"DER": [
+"PAV 02_01.02.002_ED1",
+"PAV 02_01.02.002_ED1M1",
+"PAV 02_01.02.002_ED1M1M2",
+"PAV 02_01.02.002_ED1M1M2M3",
+"PAV 02_01.02.002_ED2"
+],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 02 01.02.003": {
+"VIG": [
+"PAV 02_01.02.003"
+],
+"DER": [
+"PAV 02_01.02.003_ED1"
+],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 02 01.02.004": {
+"VIG": [
+"PAV 02_01.02.004"
+],
+"DER": [
+"PAV 02_01.02.004_ED1"
+],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 02 01.02.005": {
+"VIG": [
+"PAV 02_01.02.005"
+],
+"DER": [
+"PAV 02_01.02.005_ED1"
+],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 02 01.02.006": {
+"VIG": [
+"PAV 02_01.02.006"
+],
+"DER": [
+"PAV 02_01.02.006_ED1"
+],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 03 01.01.001": {
+"VIG": [
+"PAV 03_01.01.001_ED1M1M2"
+],
+"DER": [
+"PAV 03_01.01.001_ED1",
+"PAV 03_01.01.001_ED1M1"
+],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 04 01.01.001": {
+"VIG": [
+"PAV 04_01.01.001_ED1M1"
+],
+"DER": [
+"PAV 04_01.01.001_ED1"
+],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 04 01.02.001": {
+"VIG": [
+"PAV 04_01.02.001_ED1M1"
+],
+"DER": [
+"PAV 04_01.02.001_ED1"
+],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 04 01.03.001": {
+"VIG": [
+"PAV 04_01.03.001_ED1M1"
+],
+"DER": [
+"PAV 04_01.03.001_ED1"
+],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 05 01.01.001": {
+"VIG": [
+"PAV 05_01.01.001_ED1"
+],
+"DER": [],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 05 01.02.001": {
+"VIG": [
+"PAV 05_01.02.001_ED1"
+],
+"DER": [],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 05 01.02.002": {
+"VIG": [
+"PAV 05_01.02.002_ED1"
+],
+"DER": [],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 05 01.02.003": {
+"VIG": [
+"PAV 05_01.02.003_ED1"
+],
+"DER": [],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"PAV 05 01.02.004": {
+"VIG": [
+"PAV 05_01.02.004_ED1"
+],
+"DER": [],
+"area": [
+"10. PLANOS TIPO"
+]
+},
+"NAP 1-1-0.0": {
+"VIG": [],
+"DER": [
+"NAP 1-1-0.0"
+],
+"area": [
+"09. PLIEGOS TIPO (PPTA)"
+]
+},
+"ET 03.365.520.0": {
+"VIG": [],
+"DER": [
+"ET 03.365.520.0"
+],
+"area": [
+"06. PASOS A NIVEL"
+]
+},
+"ET 03.365.524.2": {
+"VIG": [],
+"DER": [
+"ET 03.365.524.2"
+],
+"area": [
+"06. PASOS A NIVEL"
+]
+},
+"ET 03.365.531.7": {
+"VIG": [],
+"DER": [
+"ET 03.365.531.7"
+],
+"area": [
+"06. PASOS A NIVEL"
+]
+},
+"NAV 6-0-1.0": {
+"VIG": [],
+"DER": [
+"NAV 6-0-1.0_2"
+],
+"area": [
+"06. PASOS A NIVEL"
+]
+},
+"NAG 9-0-1.0": {
+"VIG": [],
+"DER": [
+"NAG 9-0-1.0",
+"NAG 9-0-1.0_1M1",
+"NAG 9-0-1.0_1M1M2",
+"NAG 9-0-1.0_2",
+"NAG 9-0-1.0_ED2M1",
+"NAG 9-0-1.0_ED2M1M2",
+"NAG 9-0-1.0_ED3"
+],
+"area": [
+"08. BASE DE PRECIOS (BPA)"
+]
+},
+"NAG 9-0-2.0": {
+"VIG": [],
+"DER": [
+"NAG 9-0-2.0",
+"NAG 9-0-2.0_ED1M1",
+"NAG 9-0-2.0_ED1M1M2",
+"NAG 9-0-2.0_ED2"
+],
+"area": [
+"08. BASE DE PRECIOS (BPA)"
+]
+},
+"NAG 9-0-3.0": {
+"VIG": [],
+"DER": [
+"NAG 9-0-3.0_ED1",
+"NAG 9-0-3.0_ED1M1",
+"NAG 9-0-3.0_ED2"
+],
+"area": [
+"08. BASE DE PRECIOS (BPA)"
+]
+},
+"NAG 9-0-4.0": {
+"VIG": [],
+"DER": [
+"NAG 9-0-4.0",
+"NAG 9-0-4.0_1M1",
+"NAG 9-0-4.0_1M1M2",
+"NAG 9-0-4.0_2",
+"NAG 9-0-4.0_ED2M1",
+"NAG 9-0-4.0_ED2M1M2",
+"NAG 9-0-4.0_ED3"
+],
+"area": [
+"08. BASE DE PRECIOS (BPA)"
+]
+},
+"NAG 9-0-5.0": {
+"VIG": [],
+"DER": [
+"NAG 9-0-5.0",
+"NAG 9-0-5.0_1M1",
+"NAG 9-0-5.0_1M1M2",
+"NAG 9-0-5.0_2",
+"NAG 9-0-5.0_ED2M1",
+"NAG 9-0-5.0_ED2M1M2",
+"NAG 9-0-5.0_ED3"
+],
+"area": [
+"08. BASE DE PRECIOS (BPA)"
+]
+},
+"NAG 9-0-6.0": {
+"VIG": [],
+"DER": [
+"NAG 9-0-6.0",
+"NAG 9-0-6.0_2",
+"NAG 9-0-6.0_ED2M1",
+"NAG 9-0-6.0_ED3"
+],
+"area": [
+"08. BASE DE PRECIOS (BPA)"
+]
+},
+"NAG 9-0-7.0": {
+"VIG": [],
+"DER": [
+"NAG 9-0-7.0_ED1",
+"NAG 9-0-7.0_ED2"
+],
+"area": [
+"08. BASE DE PRECIOS (BPA)"
+]
+},
+"NAG 9-1-0.0": {
+"VIG": [],
+"DER": [
+"NAG 9-1-0.0",
+"NAG 9-1-0.0_2",
+"NAG 9-1-0.0_ED2M1",
+"NAG 9-1-0.0_ED2M1M2",
+"NAG 9-1-0.0_ED3",
+"NAG 9-1-0.0_ED4"
+],
+"area": [
+"08. BASE DE PRECIOS (BPA)"
+]
+},
+"NAG 9-1-0.1": {
+"VIG": [],
+"DER": [
+"NAG 9-1-0.1",
+"NAG 9-1-0.1_1M1",
+"NAG 9-1-0.1_2",
+"NAG 9-1-0.1_ED2M1",
+"NAG 9-1-0.1_ED2M1M2",
+"NAG 9-1-0.1_ED3"
+],
+"area": [
+"08. BASE DE PRECIOS (BPA)"
+]
+},
+"NAG 9-1-0.2": {
+"VIG": [],
+"DER": [
+"NAG 9-1-0.2",
+"NAG 9-1-0.2_1M1",
+"NAG 9-1-0.2_2",
+"NAG 9-1-0.2_ED2M1",
+"NAG 9-1-0.2_ED2M1M2",
+"NAG 9-1-0.2_ED3"
+],
+"area": [
+"08. BASE DE PRECIOS (BPA)"
+]
+},
+"ET 03.316.002.9": {
+"VIG": [],
+"DER": [
+"ET 03.316.002.9"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"IGP 0.1.2.12": {
+"VIG": [],
+"DER": [
+"IGP-0.1.2.12"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"IGP 5": {
+"VIG": [],
+"DER": [
+"IGP-5"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAP 2-0-0.3": {
+"VIG": [],
+"DER": [
+"NAP 2-0-0.3"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAP 2-1-1.1": {
+"VIG": [],
+"DER": [
+"NAP 2-1-1.1"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAP 2-1-1.3": {
+"VIG": [],
+"DER": [
+"NAP 2-1-1.3"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAP 2-1-2.1": {
+"VIG": [],
+"DER": [
+"NAP 2-1-2.1"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAP 2-1-2.2": {
+"VIG": [],
+"DER": [
+"NAP 2-1-2.2"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAP 2-1-3.1": {
+"VIG": [],
+"DER": [
+"NAP 2-1-3.1"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAP 2-5-0.4": {
+"VIG": [],
+"DER": [
+"NAP 2-5-0.4"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAV 1-2-2.0": {
+"VIG": [],
+"DER": [
+"NAV 1-2-2.0"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAV 1-2-3.0": {
+"VIG": [],
+"DER": [
+"NAV 1-2-3.0"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAV 1-2-6.0": {
+"VIG": [],
+"DER": [
+"NAV 1-2-6.0"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"ET 03.314.001.3": {
+"VIG": [],
+"DER": [
+"ET 03.314.001.3"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"ET 03.314.002.1": {
+"VIG": [],
+"DER": [
+"ET 03.314.002.1"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"ET 03.314.009.6": {
+"VIG": [],
+"DER": [
+"ET 03.314.009.6"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"ET 03.314.301.7": {
+"VIG": [],
+"DER": [
+"ET 03.314.301.7"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"ET 03.324.220.7": {
+"VIG": [],
+"DER": [
+"ET 03.324.220.7"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"ET 03.324.225.6": {
+"VIG": [],
+"DER": [
+"ET 03.324.225.6"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"ET 03.326.001.9": {
+"VIG": [],
+"DER": [
+"ET 03.326.001.9"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"ET 03.327.331.9": {
+"VIG": [],
+"DER": [
+"ET 03.327.331.9"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"ET 03.348.805.7": {
+"VIG": [],
+"DER": [
+"ET 03.348.805.7"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"IGP 0.1.1": {
+"VIG": [],
+"DER": [
+"IGP-0.1.1"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"IGP 0.1.2": {
+"VIG": [],
+"DER": [
+"IGP-0.1.2"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"IGP 0.1.2.1": {
+"VIG": [],
+"DER": [
+"IGP-0.1.2.1"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"IGP 0.1.2.2": {
+"VIG": [],
+"DER": [
+"IGP-0.1.2.2"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"IGP 0.1.2.3": {
+"VIG": [],
+"DER": [
+"IGP-0.1.2.3"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"IGP 0.1.2.4": {
+"VIG": [],
+"DER": [
+"IGP-0.1.2.4"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"IGP 0.4": {
+"VIG": [],
+"DER": [
+"IGP-0.4"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAV 1-0-0.0": {
+"VIG": [],
+"DER": [
+"NAV 1-0-0.0"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAV 1-0-2.0": {
+"VIG": [],
+"DER": [
+"NAV 1-0-2.0"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAV 1-0-3.0": {
+"VIG": [],
+"DER": [
+"NAV 1-0-3.0"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAV 1-1-0.0": {
+"VIG": [],
+"DER": [
+"NAV 1-1-0.0"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAV 1-2-0.0": {
+"VIG": [],
+"DER": [
+"NAV 1-2-0.0"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAV 1-2-8.0": {
+"VIG": [],
+"DER": [
+"NAV 1-2-8.0"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAV 2-1-1.0": {
+"VIG": [],
+"DER": [
+"NAV 2-1-1.0"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAP 1-0-5.3": {
+"VIG": [],
+"DER": [
+"NAP 1-0-5.3"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAP 1-2-0.2": {
+"VIG": [],
+"DER": [
+"NAP 1-2-0.2"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAP 1-2-7.3": {
+"VIG": [],
+"DER": [
+"NAP 1-2-7.3"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAP 1-2-9.3": {
+"VIG": [],
+"DER": [
+"NAP 1-2-9.3"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAP 2-2-1.1": {
+"VIG": [],
+"DER": [
+"NAP 2-2-1.1"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAP 2-2-1.2": {
+"VIG": [],
+"DER": [
+"NAP 2-2-1.2"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAP 2-2-2.1": {
+"VIG": [],
+"DER": [
+"NAP 2-2-2.1"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAV 1-0-1.0": {
+"VIG": [],
+"DER": [
+"NAV 1-0-1.0"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAV 1-1-1.0": {
+"VIG": [],
+"DER": [
+"NAV 1-1-1.0"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAV 1-2-0.1": {
+"VIG": [],
+"DER": [
+"NAV 1-2-0.1"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAV 1-2-7.0": {
+"VIG": [],
+"DER": [
+"NAV 1-2-7.0"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAV 2-1-0.0": {
+"VIG": [],
+"DER": [
+"NAV 2-1-0.0"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAV 2-1-0.1": {
+"VIG": [],
+"DER": [
+"NAV 2-1-0.1"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAV 2-1-2.0": {
+"VIG": [],
+"DER": [
+"NAV 2-1-2.0"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAV 2-1-3.0": {
+"VIG": [],
+"DER": [
+"NAV 2-1-3.0"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAV 2-1-4.0": {
+"VIG": [],
+"DER": [
+"NAV 2-1-4.0"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAV 2-1-5.0": {
+"VIG": [],
+"DER": [
+"NAV 2-1-5.0"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAV 2-1-6.0": {
+"VIG": [],
+"DER": [
+"NAV 2-1-6.0"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAP 1-2-1.1": {
+"VIG": [],
+"DER": [
+"NAP 1-2-1.1",
+"NAP 1-2-1.1_2",
+"NAP 1-2-1.1_3"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"IGP 0.1.2.10": {
+"VIG": [],
+"DER": [
+"IGP-0.1.2.10"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"IGP 3": {
+"VIG": [],
+"DER": [
+"IGP-3"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAV 1-2-1.0": {
+"VIG": [],
+"DER": [
+"NAV 1-2-1.0"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAP 2-0-0.2": {
+"VIG": [],
+"DER": [
+"NAP 2-0-0.2"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAP 2-5-0.1": {
+"VIG": [],
+"DER": [
+"NAP 2-5-0.1"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"NAV 1-2-4.0": {
+"VIG": [],
+"DER": [
+"NAV 1-2-4.0"
+],
+"area": [
+"01. PLATAFORMA"
+]
+},
+"ET 03.328.101.5": {
+"VIG": [],
+"DER": [
+"ET 03.328.101.5"
+],
+"area": [
+"02. VÍA"
+]
+},
+"ET 03.361.101.3": {
+"VIG": [],
+"DER": [
+"ET 03.361.101.3"
+],
+"area": [
+"02. VÍA"
+]
+},
+"ET 03.361.105.4": {
+"VIG": [],
+"DER": [
+"ET 03.361.105.4"
+],
+"area": [
+"02. VÍA"
+]
+},
+"ET 03.361.110.4": {
+"VIG": [],
+"DER": [
+"ET 03.361.110.4"
+],
+"area": [
+"02. VÍA"
+]
+},
+"ET 03.361.140.1": {
+"VIG": [],
+"DER": [
+"ET 03.361.140.1"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-3-5.2": {
+"VIG": [],
+"DER": [
+"NAV 3-3-5.2"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-3-5.4": {
+"VIG": [],
+"DER": [
+"NAV 3-3-5.4"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-6-3.1": {
+"VIG": [],
+"DER": [
+"NAV 3-6-3.1"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-4-0.0": {
+"VIG": [],
+"DER": [
+"NAV 3-4-0.0"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-4-0.1": {
+"VIG": [],
+"DER": [
+"NAV 3-4-0.1"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-4-0.2": {
+"VIG": [],
+"DER": [
+"NAV 3-4-0.2"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-4-1.0": {
+"VIG": [],
+"DER": [
+"NAV 3-4-1.0"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-4-2.1": {
+"VIG": [],
+"DER": [
+"NAV 3-4-2.1"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-4-7.1": {
+"VIG": [],
+"DER": [
+"NAV 3-4-7.1"
+],
+"area": [
+"02. VÍA"
+]
+},
+"ET 03.339.005.5": {
+"VIG": [],
+"DER": [
+"ET 03.339.005.5"
+],
+"area": [
+"02. VÍA"
+]
+},
+"ET 03.360.101.4": {
+"VIG": [],
+"DER": [
+"ET 03.360.101.4"
+],
+"area": [
+"02. VÍA"
+]
+},
+"ET 03.362.102.0": {
+"VIG": [],
+"DER": [
+"ET 03.362.102.0"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-0-0.0": {
+"VIG": [],
+"DER": [
+"NAV 3-0-0.0"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-0-1.0": {
+"VIG": [],
+"DER": [
+"NAV 3-0-1.0"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-0-2.0": {
+"VIG": [],
+"DER": [
+"NAV 3-0-2.0"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-0-3.2": {
+"VIG": [],
+"DER": [
+"NAV 3-0-3.2"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-0-4.0": {
+"VIG": [],
+"DER": [
+"NAV 3-0-4.0"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-0-5.0": {
+"VIG": [],
+"DER": [
+"NAV 3-0-5.0"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-0-6.1": {
+"VIG": [],
+"DER": [
+"NAV 3-0-6.1"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-0-6.2": {
+"VIG": [],
+"DER": [
+"NAV 3-0-6.2"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-3-2.0": {
+"VIG": [],
+"DER": [
+"NAV 3-3-2.0"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-3-2.3": {
+"VIG": [],
+"DER": [
+"NAV 3-3-2.3"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-3-2.4": {
+"VIG": [],
+"DER": [
+"NAV 3-3-2.4"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-3-2.5": {
+"VIG": [],
+"DER": [
+"NAV 3-3-2.5"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 4-4-2.0": {
+"VIG": [],
+"DER": [
+"NAV 4-4-2.0"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 4-4-2.1": {
+"VIG": [],
+"DER": [
+"NAV 4-4-2.1"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NRV 3-0-3.0": {
+"VIG": [],
+"DER": [
+"NRV 3-0-3.0"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 0-2-0.0": {
+"VIG": [],
+"DER": [
+"NAV 0-2-0.0"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 0-2-0.1": {
+"VIG": [],
+"DER": [
+"NAV 0-2-0.1"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 0-2-3.0": {
+"VIG": [],
+"DER": [
+"NAV 0-2-3.0"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-2-1.0": {
+"VIG": [],
+"DER": [
+"NAV 7-2-1.0"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-3-0.0": {
+"VIG": [],
+"DER": [
+"NAV 7-3-0.0"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-3-1.0": {
+"VIG": [],
+"DER": [
+"NAV 7-3-1.0"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-3-2.0": {
+"VIG": [],
+"DER": [
+"NAV 7-3-2.0"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-3-2.5": {
+"VIG": [],
+"DER": [
+"NAV 7-3-2.5"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-3-3.0": {
+"VIG": [],
+"DER": [
+"NAV 7-3-3.0"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-3-3.1": {
+"VIG": [],
+"DER": [
+"NAV 7-3-3.1"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-3-3.2": {
+"VIG": [],
+"DER": [
+"NAV 7-3-3.2"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-3-3.3": {
+"VIG": [],
+"DER": [
+"NAV 7-3-3.3"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-3-3.4": {
+"VIG": [],
+"DER": [
+"NAV 7-3-3.4"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-3-3.5": {
+"VIG": [],
+"DER": [
+"NAV 7-3-3.5"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-3-3.6": {
+"VIG": [],
+"DER": [
+"NAV 7-3-3.6"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-3-3.7": {
+"VIG": [],
+"DER": [
+"NAV 7-3-3.7"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-3-4.0": {
+"VIG": [],
+"DER": [
+"NAV 7-3-4.0"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-3-4.1": {
+"VIG": [],
+"DER": [
+"NAV 7-3-4.1"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-3-4.2": {
+"VIG": [],
+"DER": [
+"NAV 7-3-4.2"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-3-4.3": {
+"VIG": [],
+"DER": [
+"NAV 7-3-4.3"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-3-5.0": {
+"VIG": [],
+"DER": [
+"NAV 7-3-5.0"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-3-5.5": {
+"VIG": [],
+"DER": [
+"NAV 7-3-5.5"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-3-6.0": {
+"VIG": [],
+"DER": [
+"NAV 7-3-6.0"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-3-7.0": {
+"VIG": [],
+"DER": [
+"NAV 7-3-7.0"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-3-7.1": {
+"VIG": [],
+"DER": [
+"NAV 7-3-7.1"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-3-7.5": {
+"VIG": [],
+"DER": [
+"NAV 7-3-7.5"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-3-7.8": {
+"VIG": [],
+"DER": [
+"NAV 7-3-7.8"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-3-8.0": {
+"VIG": [],
+"DER": [
+"NAV 7-3-8.0"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-3-8.1": {
+"VIG": [],
+"DER": [
+"NAV 7-3-8.1"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-4-0.1": {
+"VIG": [],
+"DER": [
+"NAV 7-4-0.1"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-4-1.1": {
+"VIG": [],
+"DER": [
+"NAV 7-4-1.1"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-5-0.1": {
+"VIG": [],
+"DER": [
+"NAV 7-5-0.1"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-5-1.1": {
+"VIG": [],
+"DER": [
+"NAV 7-5-1.1"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-5-2.1": {
+"VIG": [],
+"DER": [
+"NAV 7-5-2.1"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-5-3.1": {
+"VIG": [],
+"DER": [
+"NAV 7-5-3.1"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-5-6.1": {
+"VIG": [],
+"DER": [
+"NAV 7-5-6.1"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-5-7.1": {
+"VIG": [],
+"DER": [
+"NAV 7-5-7.1"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-6-0.1": {
+"VIG": [],
+"DER": [
+"NAV 7-6-0.1"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-6-1.1": {
+"VIG": [],
+"DER": [
+"NAV 7-6-1.1"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-6-2.1": {
+"VIG": [],
+"DER": [
+"NAV 7-6-2.1"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NRV 2-0-0.0": {
+"VIG": [],
+"DER": [
+"NRV 2-0-0.0"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NRV 2-0-0.1": {
+"VIG": [],
+"DER": [
+"NRV 2-0-0.1"
+],
+"area": [
+"02. VÍA"
+]
+},
+"ET 03.360.580.9": {
+"VIG": [],
+"DER": [
+"ET 03.360.580.9"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 5-0-1.0": {
+"VIG": [],
+"DER": [
+"NAV 5-0-1.0",
+"NAV 5-0-1.0 anejo 1"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 5-0-1.1": {
+"VIG": [],
+"DER": [
+"NAV 5-0-1.1",
+"NAV 5-0-1.1_1M1",
+"NAV 5-0-1.1_2"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-1-0.0": {
+"VIG": [],
+"DER": [
+"NAV 7-1-0.0"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-1-0.1": {
+"VIG": [],
+"DER": [
+"NAV 7-1-0.1"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-1-0.2": {
+"VIG": [],
+"DER": [
+"NAV 7-1-0.2"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-1-0.3": {
+"VIG": [],
+"DER": [
+"NAV 7-1-0.3"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-1-0.5": {
+"VIG": [],
+"DER": [
+"NAV 7-1-0.5"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-1-3.1": {
+"VIG": [],
+"DER": [
+"NAV 7-1-3.1"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-1-3.2": {
+"VIG": [],
+"DER": [
+"NAV 7-1-3.2"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-1-5.1": {
+"VIG": [],
+"DER": [
+"NAV 7-1-5.1"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-1-5.2": {
+"VIG": [],
+"DER": [
+"NAV 7-1-5.2"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-1-9.1": {
+"VIG": [],
+"DER": [
+"NAV 7-1-9.1"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-1-9.2": {
+"VIG": [],
+"DER": [
+"NAV 7-1-9.2"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 7-0-1.0": {
+"VIG": [],
+"DER": [
+"NAV 7-0-1.0"
+],
+"area": [
+"02. VÍA"
+]
+},
+"ET 03.316.001.1": {
+"VIG": [],
+"DER": [
+"ET 03.316.001.1"
+],
+"area": [
+"02. VÍA"
+]
+},
+"ET 03.324.005.2": {
+"VIG": [],
+"DER": [
+"ET 03.324.005.2"
+],
+"area": [
+"02. VÍA"
+]
+},
+"ET 03.360.102.2": {
+"VIG": [],
+"DER": [
+"ET 03.360.102.2"
+],
+"area": [
+"02. VÍA"
+]
+},
+"ET 03.360.103.0": {
+"VIG": [],
+"DER": [
+"ET 03.360.103.0_2"
+],
+"area": [
+"02. VÍA"
+]
+},
+"ET 03.360.104.8": {
+"VIG": [],
+"DER": [
+"ET 03.360.104.8"
+],
+"area": [
+"02. VÍA"
+]
+},
+"ET 03.360.105.5": {
+"VIG": [],
+"DER": [
+"ET 03.360.105.5"
+],
+"area": [
+"02. VÍA"
+]
+},
+"ET 03.360.107.1": {
+"VIG": [],
+"DER": [
+"ET 03.360.107.1"
+],
+"area": [
+"02. VÍA"
+]
+},
+"ET 03.360.108.9": {
+"VIG": [],
+"DER": [
+"ET 03.360.108.9"
+],
+"area": [
+"02. VÍA"
+]
+},
+"ET 03.360.110.5": {
+"VIG": [],
+"DER": [
+"ET 03.360.110.5"
+],
+"area": [
+"02. VÍA"
+]
+},
+"ET 03.360.111.3": {
+"VIG": [],
+"DER": [
+"ET 03.360.111.3"
+],
+"area": [
+"02. VÍA"
+]
+},
+"ET 03.360.112.1": {
+"VIG": [],
+"DER": [
+"ET 03.360.112.1"
+],
+"area": [
+"02. VÍA"
+]
+},
+"ET 03.360.113.9": {
+"VIG": [],
+"DER": [
+"ET 03.360.113.9"
+],
+"area": [
+"02. VÍA"
+]
+},
+"ET 03.360.201.2": {
+"VIG": [],
+"DER": [
+"ET 03.360.201.2"
+],
+"area": [
+"02. VÍA"
+]
+},
+"ET 03.360.202.0": {
+"VIG": [],
+"DER": [
+"ET 03.360.202.0"
+],
+"area": [
+"02. VÍA"
+]
+},
+"ET 03.360.302.3": {
+"VIG": [],
+"DER": [
+"ET 03.360.302.3"
+],
+"area": [
+"02. VÍA"
+]
+},
+"ET 03.360.559.3": {
+"VIG": [],
+"DER": [
+"ET 03.360.559.3"
+],
+"area": [
+"02. VÍA"
+]
+},
+"ET 03.360.560.1": {
+"VIG": [],
+"DER": [
+"ET 03.360.560.1"
+],
+"area": [
+"02. VÍA"
+]
+},
+"ET 03.360.561.9": {
+"VIG": [],
+"DER": [
+"ET 03.360.561.9"
+],
+"area": [
+"02. VÍA"
+]
+},
+"ET 03.360.562.7": {
+"VIG": [],
+"DER": [
+"ET 03.360.562.7_3"
+],
+"area": [
+"02. VÍA"
+]
+},
+"ET 03.360.563.5": {
+"VIG": [],
+"DER": [
+"ET 03.360.563.5"
+],
+"area": [
+"02. VÍA"
+]
+},
+"ET 03.360.564.3": {
+"VIG": [],
+"DER": [
+"ET 03.360.564.3"
+],
+"area": [
+"02. VÍA"
+]
+},
+"ET 03.360.565.0": {
+"VIG": [],
+"DER": [
+"ET 03.360.565.0"
+],
+"area": [
+"02. VÍA"
+]
+},
+"ET 03.360.567.6": {
+"VIG": [],
+"DER": [
+"ET 03.360.567.6"
+],
+"area": [
+"02. VÍA"
+]
+},
+"ET 03.360.568.4": {
+"VIG": [],
+"DER": [
+"ET 03.360.568.4"
+],
+"area": [
+"02. VÍA"
+]
+},
+"ET 03.360.569.2": {
+"VIG": [],
+"DER": [
+"ET 03.360.569.2"
+],
+"area": [
+"02. VÍA"
+]
+},
+"ET 03.360.570.0": {
+"VIG": [],
+"DER": [
+"ET 03.360.570.0"
+],
+"area": [
+"02. VÍA"
+]
+},
+"ET 03.360.573.4": {
+"VIG": [],
+"DER": [
+"ET 03.360.573.4"
+],
+"area": [
+"02. VÍA"
+]
+},
+"ET 03.360.575.9": {
+"VIG": [],
+"DER": [
+"ET 03.360.575.9"
+],
+"area": [
+"02. VÍA"
+]
+},
+"ET 03.360.576.7": {
+"VIG": [],
+"DER": [
+"ET 03.360.576.7"
+],
+"area": [
+"02. VÍA"
+]
+},
+"ET 03.365.303.1": {
+"VIG": [],
+"DER": [
+"ET 03.365.303.1"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-1-0.0": {
+"VIG": [],
+"DER": [
+"NAV 3-1-0.0"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-1-2.1": {
+"VIG": [],
+"DER": [
+"NAV 3-1-2.1"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-1-3.1": {
+"VIG": [],
+"DER": [
+"NAV 3-1-3.1"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-2-0.0": {
+"VIG": [],
+"DER": [
+"NAV 3-2-0.0"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-2-0.2": {
+"VIG": [],
+"DER": [
+"NAV 3-2-0.2"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-2-1.0": {
+"VIG": [],
+"DER": [
+"NAV 3-2-1.0"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-2-1.1": {
+"VIG": [],
+"DER": [
+"NAV 3-2-1.1"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-2-1.2": {
+"VIG": [],
+"DER": [
+"NAV 3-2-1.2"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-2-1.3": {
+"VIG": [],
+"DER": [
+"NAV 3-2-1.3"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-2-2.0": {
+"VIG": [],
+"DER": [
+"NAV 3-2-2.0"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-2-2.1": {
+"VIG": [],
+"DER": [
+"NAV 3-2-2.1"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-2-3.0": {
+"VIG": [],
+"DER": [
+"NAV 3-2-3.0"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-2-4.0": {
+"VIG": [],
+"DER": [
+"NAV 3-2-4.0"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-2-5.1": {
+"VIG": [],
+"DER": [
+"NAV 3-2-5.1"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-3-0.0": {
+"VIG": [],
+"DER": [
+"NAV 3-3-0.0"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-3-1.0": {
+"VIG": [],
+"DER": [
+"NAV 3-3-1.0"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NAV 3-3-4.0": {
+"VIG": [],
+"DER": [
+"NAV 3-3-4.0"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NRV 3-1-1.0": {
+"VIG": [],
+"DER": [
+"NRV 3-1-1.0"
+],
+"area": [
+"02. VÍA"
+]
+},
+"NRV 3-3-0.0": {
+"VIG": [],
+"DER": [
+"NRV 3-3-0.0"
+],
+"area": [
+"02. VÍA"
+]
+},
+"ET 03.300.101.7": {
+"VIG": [],
+"DER": [
+"ET 03.300.101.7"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.300.102.5": {
+"VIG": [],
+"DER": [
+"ET 03.300.102.5"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.300.103.3": {
+"VIG": [],
+"DER": [
+"ET 03.300.103.3"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.300.105.8": {
+"VIG": [],
+"DER": [
+"ET 03.300.105.8"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.300.106.6": {
+"VIG": [],
+"DER": [
+"ET 03.300.106.6"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.300.107.4": {
+"VIG": [],
+"DER": [
+"ET 03.300.107.4"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.300.108.2": {
+"VIG": [],
+"DER": [
+"ET 03.300.108.2"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.300.109.0": {
+"VIG": [],
+"DER": [
+"ET 03.300.109.0"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.300.114.0": {
+"VIG": [],
+"DER": [
+"ET 03.300.114.0"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.300.118.1": {
+"VIG": [],
+"DER": [
+"ET 03.300.118.1"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.300.120.7": {
+"VIG": [],
+"DER": [
+"ET 03.300.120.7"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.300.125.6": {
+"VIG": [],
+"DER": [
+"ET 03.300.125.6"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.300.161.1": {
+"VIG": [],
+"DER": [
+"ET 03.300.161.1"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.300.171.0": {
+"VIG": [],
+"DER": [
+"ET 03.300.171.0"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.300.180.1": {
+"VIG": [],
+"DER": [
+"ET 03.300.180.1"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.300.301.3": {
+"VIG": [],
+"DER": [
+"ET 03.300.301.3"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.310.101.5": {
+"VIG": [],
+"DER": [
+"ET 03.310.101.5"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.311.201.2": {
+"VIG": [],
+"DER": [
+"ET 03.311.201.2"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.312.001.5": {
+"VIG": [],
+"DER": [
+"ET 03.312.001.5"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.312.003.1": {
+"VIG": [],
+"DER": [
+"ET 03.312.003.1"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.312.603.8": {
+"VIG": [],
+"DER": [
+"ET 03.312.603.8"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.313.002.2": {
+"VIG": [],
+"DER": [
+"ET 03.313.002.2"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.313.003.0": {
+"VIG": [],
+"DER": [
+"ET 03.313.003.0"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.313.004.8": {
+"VIG": [],
+"DER": [
+"ET 03.313.004.8"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.313.100.4": {
+"VIG": [],
+"DER": [
+"ET 03.313.100.4"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.314.311.6": {
+"VIG": [],
+"DER": [
+"ET 03.314.311.6"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.314.503.8": {
+"VIG": [],
+"DER": [
+"ET 03.314.503.8"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.324.213.2": {
+"VIG": [],
+"DER": [
+"ET 03.324.213.2"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.324.214.0": {
+"VIG": [],
+"DER": [
+"ET 03.324.214.0"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.324.312.2": {
+"VIG": [],
+"DER": [
+"ET 03.324.312.2"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.348.602.8": {
+"VIG": [],
+"DER": [
+"ET 03.348.602.8"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.352.103.0": {
+"VIG": [],
+"DER": [
+"ET 03.352.103.0"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.352.105.5": {
+"VIG": [],
+"DER": [
+"ET 03.352.105.5"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.352.301.0": {
+"VIG": [],
+"DER": [
+"ET 03.352.301.0"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.352.302.8": {
+"VIG": [],
+"DER": [
+"ET 03.352.302.8"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.352.304.4": {
+"VIG": [],
+"DER": [
+"ET 03.352.304.4"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.352.312.7": {
+"VIG": [],
+"DER": [
+"ET 03.352.312.7"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.354.001.4": {
+"VIG": [],
+"DER": [
+"ET 03.354.001.4"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.354.016.2": {
+"VIG": [],
+"DER": [
+"ET 03.354.016.2"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.354.017.0": {
+"VIG": [],
+"DER": [
+"ET 03.354.017.0"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.354.018.8": {
+"VIG": [],
+"DER": [
+"ET 03.354.018.8"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.354.020.4": {
+"VIG": [],
+"DER": [
+"ET 03.354.020.4"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.354.040.2": {
+"VIG": [],
+"DER": [
+"ET 03.354.040.2"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.355.043.5": {
+"VIG": [],
+"DER": [
+"ET 03.355.043.5"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.355.090.6": {
+"VIG": [],
+"DER": [
+"ET 03.355.090.6"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.355.101.1": {
+"VIG": [],
+"DER": [
+"ET 03.355.101.1"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.364.001.2": {
+"VIG": [],
+"DER": [
+"ET 03.364.001.2"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.364.002.0": {
+"VIG": [],
+"DER": [
+"ET 03.364.002.0"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.364.003.8": {
+"VIG": [],
+"DER": [
+"ET 03.364.003.8"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.364.005.3": {
+"VIG": [],
+"DER": [
+"ET 03.364.005.3"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.364.006.1": {
+"VIG": [],
+"DER": [
+"ET 03.364.006.1"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.364.007.9": {
+"VIG": [],
+"DER": [
+"ET 03.364.007.9"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.364.009.5": {
+"VIG": [],
+"DER": [
+"ET 03.364.009.5_2"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.364.010.3": {
+"VIG": [],
+"DER": [
+"ET 03.364.010.3"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.364.012.9": {
+"VIG": [],
+"DER": [
+"ET 03.364.012.9"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.364.017.8": {
+"VIG": [],
+"DER": [
+"ET 03.364.017.8",
+"ET 03.364.017.8_2"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.364.100.2": {
+"VIG": [],
+"DER": [
+"ET 03.364.100.2"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.364.110.1": {
+"VIG": [],
+"DER": [
+"ET 03.364.110.1"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.364.152.3": {
+"VIG": [],
+"DER": [
+"ET 03.364.152.3"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.364.157.2": {
+"VIG": [],
+"DER": [
+"ET 03.364.157.2"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.364.201.8": {
+"VIG": [],
+"DER": [
+"ET 03.364.201.8"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.364.501.1": {
+"VIG": [],
+"DER": [
+"ET 03.364.501.1"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.364.502.9": {
+"VIG": [],
+"DER": [
+"ET 03.364.502.9"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.364.504.5": {
+"VIG": [],
+"DER": [
+"ET 03.364.504.5"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.364.505.2": {
+"VIG": [],
+"DER": [
+"ET 03.364.505.2"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.366.206.5": {
+"VIG": [],
+"DER": [
+"ET 03.366.206.5"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"NAE 104": {
+"VIG": [],
+"DER": [
+"NAE 104"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"NAE 105": {
+"VIG": [],
+"DER": [
+"NAE 105"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"NAE 120": {
+"VIG": [],
+"DER": [
+"NAE 120"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.348.603.6": {
+"VIG": [],
+"DER": [
+"ET 03.348.603.6"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.354.010.5": {
+"VIG": [],
+"DER": [
+"ET 03.354.010.5"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.355.054.2": {
+"VIG": [],
+"DER": [
+"ET 03.355.054.2"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.355.055.9": {
+"VIG": [],
+"DER": [
+"ET 03.355.055.9"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.359.102.5": {
+"VIG": [],
+"DER": [
+"ET 03.359.102.5"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"ET 03.359.105.8": {
+"VIG": [],
+"DER": [
+"ET 03.359.105.8"
+],
+"area": [
+"03. ENERGÍA"
+]
+},
+"RTS 04-96": {
+"VIG": [],
+"DER": [
+"RTS 04-96"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.332.305.6": {
+"VIG": [],
+"DER": [
+"ET 03.332.305.6"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.365.508.5": {
+"VIG": [],
+"DER": [
+"ET 03.365.508.5"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"NRS 03.432.331": {
+"VIG": [],
+"DER": [
+"NRS 03.432.331"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"NRS 03.432.332": {
+"VIG": [],
+"DER": [
+"NRS 03.432.332"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"NRS 03.432.333": {
+"VIG": [],
+"DER": [
+"NRS 03.432.333"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"NRS 03.432.334": {
+"VIG": [],
+"DER": [
+"NRS 03.432.334"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"NRS 03.432.335": {
+"VIG": [],
+"DER": [
+"NRS 03.432.335"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"NRS 03.432.340": {
+"VIG": [],
+"DER": [
+"NRS 03.432.340"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"NRS 03.432.341": {
+"VIG": [],
+"DER": [
+"NRS 03.432.341"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"NRS 03.432.342": {
+"VIG": [],
+"DER": [
+"NRS 03.432.342"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"NRS 03.432.343": {
+"VIG": [],
+"DER": [
+"NRS 03.432.343"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"NRS 03.432.344": {
+"VIG": [],
+"DER": [
+"NRS 03.432.344"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"NRS 04": {
+"VIG": [],
+"DER": [
+"NRS 04 BORRADOR 0.2"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"NRS 06": {
+"VIG": [],
+"DER": [
+"NRS 06 BORRADOR 0.1"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"RTS 06-96": {
+"VIG": [],
+"DER": [
+"RTS 06-96"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"NAS 840-1": {
+"VIG": [],
+"DER": [
+"NAS 840-1_ED1"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"NAS 840-2": {
+"VIG": [],
+"DER": [
+"NAS 840-2_ED1"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"NAS 840-3": {
+"VIG": [],
+"DER": [
+"NAS 840-3_ED1",
+"NAS 840-3_ED2"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"NAS 840-4": {
+"VIG": [],
+"DER": [
+"NAS 840-4_ED1"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.323.010.3": {
+"VIG": [],
+"DER": [
+"ET 03.323.010.3"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.323.021.0": {
+"VIG": [],
+"DER": [
+"ET 03.323.021.0"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.327.336.8": {
+"VIG": [],
+"DER": [
+"ET 03.327.336.8"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.365.001.1": {
+"VIG": [],
+"DER": [
+"ET 03.365.001.1_3"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.365.002.9": {
+"VIG": [],
+"DER": [
+"ET 03.365.002.9"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.365.004.5": {
+"VIG": [],
+"DER": [
+"ET 03.365.004.5"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.365.005.2": {
+"VIG": [],
+"DER": [
+"ET 03.365.005.2"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.365.007.8": {
+"VIG": [],
+"DER": [
+"ET 03.365.007.8"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.365.506.9": {
+"VIG": [],
+"DER": [
+"ET 03.365.506.9"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.365.507.7": {
+"VIG": [],
+"DER": [
+"ET 03.365.507.7"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"NAS 102": {
+"VIG": [],
+"DER": [
+"NAS 102"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"RTS 01-96": {
+"VIG": [],
+"DER": [
+"RTS 01-96"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.313.101.2": {
+"VIG": [],
+"DER": [
+"ET 03.313.101.2"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.313.103.8": {
+"VIG": [],
+"DER": [
+"ET 03.313.103.8"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.353.710.1": {
+"VIG": [],
+"DER": [
+"ET 03.353.710.1"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.353.720.0": {
+"VIG": [],
+"DER": [
+"ET 03.353.720.0"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.354.002.2": {
+"VIG": [],
+"DER": [
+"ET 03.354.002.2"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.354.003.0": {
+"VIG": [],
+"DER": [
+"ET 03.354.003.0"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.354.005.5": {
+"VIG": [],
+"DER": [
+"ET 03.354.005.5_2"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.354.007.1": {
+"VIG": [],
+"DER": [
+"ET 03.354.007.1"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.354.008.9": {
+"VIG": [],
+"DER": [
+"ET 03.354.008.9"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.354.013.9": {
+"VIG": [],
+"DER": [
+"ET 03.354.013.9"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.354.014.7": {
+"VIG": [],
+"DER": [
+"ET 03.354.014.7"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.365.050.8": {
+"VIG": [],
+"DER": [
+"ET 03.365.050.8"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.365.051.6": {
+"VIG": [],
+"DER": [
+"ET 03.365.051.6",
+"ET 03.365.051.6_2"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN",
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.365.053.2": {
+"VIG": [],
+"DER": [
+"ET 03.365.053.2"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.365.054.0": {
+"VIG": [],
+"DER": [
+"ET 03.365.054.0"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.365.063.1": {
+"VIG": [],
+"DER": [
+"ET 03.365.063.1_3",
+"ET 03.365.063.1_4"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.365.070.6": {
+"VIG": [],
+"DER": [
+"ET 03.365.070.6"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.365.504.4": {
+"VIG": [],
+"DER": [
+"ET 03.365.504.4"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.365.509.3": {
+"VIG": [],
+"DER": [
+"ET 03.365.509.3"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.365.510.1": {
+"VIG": [],
+"DER": [
+"ET 03.365.510.1"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.365.512.7": {
+"VIG": [],
+"DER": [
+"ET 03.365.512.7"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.365.515.0": {
+"VIG": [],
+"DER": [
+"ET 03.365.515.0"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.365.516.8": {
+"VIG": [],
+"DER": [
+"ET 03.365.516.8"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.365.518.4": {
+"VIG": [],
+"DER": [
+"ET 03.365.518.4"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.366.205.7": {
+"VIG": [],
+"DER": [
+"ET 03.366.205.7"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.366.701.5": {
+"VIG": [],
+"DER": [
+"ET 03.366.701.5"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.366.703.1": {
+"VIG": [],
+"DER": [
+"ET 03.366.703.1"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.366.705.6": {
+"VIG": [],
+"DER": [
+"ET 03.366.705.6"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.366.706.4": {
+"VIG": [],
+"DER": [
+"ET 03.366.706.4"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.366.717.1": {
+"VIG": [],
+"DER": [
+"ET 03.366.717.1"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ITS 58": {
+"VIG": [],
+"DER": [
+"ITS 58"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"NRS 03.432.310": {
+"VIG": [],
+"DER": [
+"NRS 03.432.310"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.359.103.3": {
+"VIG": [],
+"DER": [
+"ET 03.359.103.3_12-12",
+"ET 03.359.103.3_1R"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.365.550.7": {
+"VIG": [],
+"DER": [
+"ET 03.365.550.7"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.366.801.3": {
+"VIG": [],
+"DER": [
+"ET 03.366.801.3"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ITS 38": {
+"VIG": [],
+"DER": [
+"ITS 38"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"NRS 03": {
+"VIG": [],
+"DER": [
+"NRS 03"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"NRS 03.432.800.2": {
+"VIG": [],
+"DER": [
+"NRS 03.432.800.2"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"NRS 05": {
+"VIG": [],
+"DER": [
+"NRS 05"
+],
+"area": [
+"04. CONTROL MANDO Y SEÑALIZACIÓN"
+]
+},
+"ET 03.366.201.6": {
+"VIG": [],
+"DER": [
+"ET 03.366.201.6"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.366.202.4": {
+"VIG": [],
+"DER": [
+"ET 03.366.202.4"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.366.203.2": {
+"VIG": [],
+"DER": [
+"ET 03.366.203.2"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.366.410.3": {
+"VIG": [],
+"DER": [
+"ET 03.366.410.3"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.366.414.5": {
+"VIG": [],
+"DER": [
+"ET 03.366.414.5"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.366.419.4": {
+"VIG": [],
+"DER": [
+"ET 03.366.419.4"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.366.420.2": {
+"VIG": [],
+"DER": [
+"ET 03.366.420.2"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.366.421.0": {
+"VIG": [],
+"DER": [
+"ET 03.366.421.0"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.366.422.8": {
+"VIG": [],
+"DER": [
+"ET 03.366.422.8"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"NAT 202": {
+"VIG": [],
+"DER": [
+"NAT 202"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"NAT 403": {
+"VIG": [],
+"DER": [
+"NAT 403"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"NAT 404": {
+"VIG": [],
+"DER": [
+"NAT 404"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"NRC 03.433.106": {
+"VIG": [],
+"DER": [
+"NRC 03.433.106"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"NRC 03.433.201": {
+"VIG": [],
+"DER": [
+"NRC 03.433.201"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"NRC 03.433.203": {
+"VIG": [],
+"DER": [
+"NRC 03.433.203"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"NRC 03.433.204": {
+"VIG": [],
+"DER": [
+"NRC 03.433.204"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.313.102.0": {
+"VIG": [],
+"DER": [
+"ET 03.313.102.0"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.352.310.1": {
+"VIG": [],
+"DER": [
+"ET 03.352.310.1"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.366.204.0": {
+"VIG": [],
+"DER": [
+"ET 03.366.204.0"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.366.700.7": {
+"VIG": [],
+"DER": [
+"ET 03.366.700.7"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.366.702.3": {
+"VIG": [],
+"DER": [
+"ET 03.366.702.3"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.366.710.6": {
+"VIG": [],
+"DER": [
+"ET 03.366.710.6"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.366.711.4": {
+"VIG": [],
+"DER": [
+"ET 03.366.711.4"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.366.712.2": {
+"VIG": [],
+"DER": [
+"ET 03.366.712.2"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.366.713.0": {
+"VIG": [],
+"DER": [
+"ET 03.366.713.0"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.366.714.8": {
+"VIG": [],
+"DER": [
+"ET 03.366.714.8"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.366.715.5": {
+"VIG": [],
+"DER": [
+"ET 03.366.715.5"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.366.720.5": {
+"VIG": [],
+"DER": [
+"ET 03.366.720.5"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.366.721.3": {
+"VIG": [],
+"DER": [
+"ET 03.366.721.3"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.366.725.4": {
+"VIG": [],
+"DER": [
+"ET 03.366.725.4"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"ET 03.366.729.6": {
+"VIG": [],
+"DER": [
+"ET 03.366.729.6"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"NAT 102": {
+"VIG": [],
+"DER": [
+"NAT 102"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"NAT 104": {
+"VIG": [],
+"DER": [
+"NAT 104"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"NAT 306": {
+"VIG": [],
+"DER": [
+"NAT 306"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"NAT 402": {
+"VIG": [],
+"DER": [
+"NAT 402"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"NAT 702": {
+"VIG": [],
+"DER": [
+"NAT 702"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"NAT 703": {
+"VIG": [],
+"DER": [
+"NAT 703"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"NAT 710": {
+"VIG": [],
+"DER": [
+"NAT 710"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"NAT 711": {
+"VIG": [],
+"DER": [
+"NAT 711"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"NAT 713": {
+"VIG": [],
+"DER": [
+"NAT 713"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"NAT 715": {
+"VIG": [],
+"DER": [
+"NAT 715"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"NAT 720": {
+"VIG": [],
+"DER": [
+"NAT 720"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"NAT 736": {
+"VIG": [],
+"DER": [
+"NAT 736"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"NAT 751": {
+"VIG": [],
+"DER": [
+"NAT 751"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"NRC 03.433.103": {
+"VIG": [],
+"DER": [
+"NRC 03.433.103"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"NRC 03.433.301": {
+"VIG": [],
+"DER": [
+"NRC 03.433.301"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"NRC 03.433.303": {
+"VIG": [],
+"DER": [
+"NRC 03.433.303"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"NRC 03.433.304": {
+"VIG": [],
+"DER": [
+"NRC 03.433.304"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"NRC 03.433.305": {
+"VIG": [],
+"DER": [
+"NRC 03.433.305"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"NRC 708": {
+"VIG": [],
+"DER": [
+"NRC 708"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"NRC 721": {
+"VIG": [],
+"DER": [
+"NRC 721"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"NRC 790": {
+"VIG": [],
+"DER": [
+"NRC 790"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"NRC 03.433.601": {
+"VIG": [],
+"DER": [
+"NRC 03.433.601"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"NRC 03.433.602": {
+"VIG": [],
+"DER": [
+"NRC 03.433.602"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"NRC 03.433.603": {
+"VIG": [],
+"DER": [
+"NRC 03.433.603"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"NRC 03.433.604": {
+"VIG": [],
+"DER": [
+"NRC 03.433.604"
+],
+"area": [
+"05. TELECOMUNICACIONES Y PROTECCIÓN Y SEGURIDAD"
+]
+},
+"NAP 1-2-0.0": {
+"VIG": [],
+"DER": [
+"NAP 1-2-0.0",
+"NAP 1-2-0.0_2"
+],
+"area": [
+"07. GENERAL"
+]
+},
+"IGP 0.2": {
+"VIG": [],
+"DER": [
+"IGP-0.2"
+],
+"area": [
+"07. GENERAL"
+]
+},
+"IGP 0.3": {
+"VIG": [],
+"DER": [
+"IGP-0.3"
+],
+"area": [
+"07. GENERAL"
+]
+},
+"IGP 0.1.2.15": {
+"VIG": [],
+"DER": [
+"IGP-0.1.2.15"
+],
+"area": [
+"07. GENERAL"
+]
+},
+"IGP 0.1.2.18": {
+"VIG": [],
+"DER": [
+"IGP-0.1.2.18"
+],
+"area": [
+"07. GENERAL"
+]
+},
+"IGP 11": {
+"VIG": [],
+"DER": [
+"IGP-11"
+],
+"area": [
+"07. GENERAL"
+]
+},
+"NAV 7-0-0.0": {
+"VIG": [],
+"DER": [
+"NAV 7-0-0.0"
+],
+"area": [
+"07. GENERAL"
+]
+},
+"NAV 7-0-2.0": {
+"VIG": [],
+"DER": [
+"NAV 7-0-2.0"
+],
+"area": [
+"07. GENERAL"
+]
+},
+"NAV 7-0-3.0": {
+"VIG": [],
+"DER": [
+"NAV 7-0-3.0"
+],
+"area": [
+"07. GENERAL"
+]
+},
+"NAV 7-0-4.0": {
+"VIG": [],
+"DER": [
+"NAV 7-0-4.0"
+],
+"area": [
+"07. GENERAL"
+]
+}
+}

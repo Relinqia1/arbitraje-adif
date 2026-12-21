@@ -1,0 +1,19 @@
+# Datos de proyectos y clientes: nunca al repositorio
+*.bc3
+*.BC3
+*.men
+*.pdf
+*.xlsx
+*.xls
+*.docx
+*.gpkg
+*.qgz
+*.qgs
+*.tif
+*.sqlite
+*.csv
+base.json
+propuestas.json
+salida_*/
+__pycache__/
+.env

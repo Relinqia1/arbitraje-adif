@@ -1,0 +1,12 @@
+BASE ACUMULATIVA DE ARBITRAJE (proyectos Adif)
+
+1. Requisitos: Python 3, "pip install openpyxl" y pdftotext (poppler) para leer PDF.
+2. Añadir un proyecto:
+   python arbitraje_base.py anadir "325 27507 0500" --bc3 "ruta\presupuesto.bc3" --docs "ruta\pliego.pdf" "ruta\memoria.pdf"
+   (sin BC3 también vale: solo analiza la normativa citada)
+3. Al cargar, imprime lo que aporta el proyecto (normas nuevas, recursos nuevos o con precio distinto,
+   señales de cuadre, exposición a cambios de edición) y regenera Base_arbitraje_Adif.xlsx.
+4. Para ampliar el catálogo de cambios con impacto, editar datos/cambios_impacto.json
+   (patron_resumen/patron_codigo dicen a qué partidas afecta cada cambio). Las propuestas razonadas
+   de partidas nuevas están en datos/propuestas.json.
+5. Si cambia la carpeta de normativa, hay que regenerar datos/catalogo_normas.json y datos/control_cambios.json.

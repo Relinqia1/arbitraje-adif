@@ -1,0 +1,12 @@
+AGENTE EXPERTO EN PRESUPUESTO (contraste con la BPA) - primera versión, aplicada al DCO Valencia (dic-2026)
+
+Reglas R01-R12: ver hoja "Agente presupuesto" de
+/mnt/project-files/dco_valencia/DCO_Valencia_contraste_BPA_y_agente_presupuesto.xlsx
+
+Pasos (scripts de esta carpeta, hoy con rutas del DCO; generalizar a BC3):
+1. parse4.py  - lee los descompuestos del Anejo 4 (texto) -> descomp.json (código, ud, precio, rendimiento)
+2. cmp.py     - cruza cada recurso con la BPA 2025 (reglas/salida_agujas/referencia_recursos.json)
+                y con los cambios 2024->2025->2026 (arbitraje/bpa_evolucion/BPA_evolucion_2024_2026_y_piezas_nuevas.xlsx)
+3. imp.py     - recalcula cada partida con los precios de cada edición (mismos rendimientos)
+4. xl.py      - genera el Excel con reglas, recursos, partidas y extras nuevos
+Pendiente: entrada directa por BC3, BPA 2023 completa (para ver opciones como CIA010ab) y BPA 2026 completa.

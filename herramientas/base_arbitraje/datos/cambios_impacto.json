@@ -1,0 +1,112 @@
+[
+ {
+  "id": "CAB-ED3",
+  "norma": "ET 03.365.052.4",
+  "edicion": "3ª ed. (dic-2024)",
+  "area": "Cables de señalización",
+  "cambio": "Cables EA sin factor de reducción (EAPSSP/EATSST): la armadura pasa de cinta de acero corrugada de 0,15 mm a flejes de acero galvanizado de 0,2-0,3 mm (Z100). Se añaden cables de pares y ensayos EN 50289-3-9/3-6.",
+  "efecto": "Sube",
+  "patron_resumen": "(EAPSSP|EATSST)",
+  "patron_codigo": "^CEA",
+  "partida_nueva": "Probable: la BPA justifica el cable con material de precio anterior a la 3ª ed. (p. ej. MN27020010 3x4x1,4 EAPSSP a 7,17 €/m en proyectos de 2023 y de 2025). Si el pliego exige la ET vigente, el precio unitario no recoge el nuevo armado."
+ },
+ {
+  "id": "CAB-ED3-FR",
+  "norma": "ET 03.365.052.4",
+  "edicion": "3ª ed. (dic-2024)",
+  "area": "Cables de señalización",
+  "cambio": "Cables CC con factor de reducción (CCPSSP/CCTSST): revisión de tablas de características y ensayos.",
+  "efecto": "Neutro / leve",
+  "patron_resumen": "(CCPSSP|CCTSST)",
+  "patron_codigo": "^CEA",
+  "partida_nueva": "No previsible salvo que cambie la sección o la composición exigida."
+ },
+ {
+  "id": "SEN-ED2",
+  "norma": "ET 03.365.011.0",
+  "edicion": "2ª ed. (jun-2025) + M1 (jun-2026)",
+  "area": "Señales luminosas LED",
+  "cambio": "Se crea la señal alta NO abatible (giro de cabeza 180º, escala fija, basamento propio, dimensiones de mástil), se modifica el minimástil y los ensayos. La unidad BPA CCA040 sigue siendo la abatible (lleva 'complemento para abatimiento de señal').",
+  "efecto": "Sube si se exige no abatible",
+  "patron_resumen": "se[ñn]al alta",
+  "patron_codigo": "^CCA",
+  "partida_nueva": "Sí, si Adif pide señal no abatible: no existe unidad BPA que la describa (escala fija + sistema de giro + basamento distinto)."
+ },
+ {
+  "id": "SEN-ED2-BAJA",
+  "norma": "ET 03.365.011.0",
+  "edicion": "2ª ed. (jun-2025)",
+  "area": "Señales luminosas LED",
+  "cambio": "Se elimina el vaciado superior del basamento de señal baja y señal baja doble.",
+  "efecto": "Neutro",
+  "patron_resumen": "se[ñn]al baja",
+  "patron_codigo": "^CCA",
+  "partida_nueva": "No."
+ },
+ {
+  "id": "ACC-ED4",
+  "norma": "ET 03.365.401.3",
+  "edicion": "4ª ed. (dic-2025)",
+  "area": "Accionamientos de aguja",
+  "cambio": "Redacción completa: nueva tipología de accionamientos (admite AEH), requisitos de fiabilidad (1.000.000 maniobras / 25 años, MTBF 500.000 h) y nuevo procedimiento de validación.",
+  "efecto": "Sube",
+  "patron_resumen": "motor el[ée]ctrico|accionamiento el[ée]ctrico",
+  "patron_codigo": "^CFA",
+  "partida_nueva": "Probable: la BPA usa un material genérico 'accionamiento eléctrico 220 V c.a.' (MN19000004) sin tipología ni requisitos de la 4ª ed."
+ },
+ {
+  "id": "CAJ-M1",
+  "norma": "ET 03.365.055.7",
+  "edicion": "2ª ed.+E+M1 (jun-2026)",
+  "area": "Cajas de terminales",
+  "cambio": "Junta de neopreno obligatoria, peanas de menor altura y armarios tipo túnel como excepción, nuevos ensayos de validación.",
+  "efecto": "Leve",
+  "patron_resumen": "caja de terminales|caja.*bornas",
+  "patron_codigo": "^CDA",
+  "partida_nueva": "No previsible."
+ },
+ {
+  "id": "CAN-M2",
+  "norma": "ET 03.305.001.4",
+  "edicion": "1ª ed.+M1+M2 (ene-2024)",
+  "area": "Canaletas de hormigón",
+  "cambio": "Se eliminan las canaletas CZA y TZA de 800 y cambian árido, curado y dimensiones.",
+  "efecto": "Sube si el proyecto mide canaleta de 800",
+  "patron_resumen": "canaleta.*800|800.*canaleta",
+  "patron_codigo": "^OE",
+  "partida_nueva": "Sí, si el proyecto mide canaleta CZA/TZA 800: ese tipo ya no existe y habría que sustituirlo."
+ },
+ {
+  "id": "ASFA-M1",
+  "norma": "ET 03.365.009.4",
+  "edicion": "2ª ed.+M1 (jun-2024)",
+  "area": "ASFA Digital",
+  "cambio": "Nuevo soporte 'Tipo D' para balizas.",
+  "efecto": "Leve",
+  "patron_resumen": "soporte.*baliza|baliza.*soporte",
+  "patron_codigo": "^CG",
+  "partida_nueva": "Solo si se exige el soporte Tipo D."
+ },
+ {
+  "id": "DCO-ED3",
+  "norma": "ET 03.365.405.4",
+  "edicion": "3ª ed. (jun-2025)",
+  "area": "Detectores (DCO)",
+  "cambio": "Revisión completa: DCO en red convencional, protocolo de comunicaciones (anejo 4), elimina concentradores CDS/CDE.",
+  "efecto": "Variable",
+  "patron_resumen": "detector de cajas|DCO|concentrador",
+  "patron_codigo": "",
+  "partida_nueva": "Revisar si el proyecto mide concentradores CDS/CDE: ya no tienen requisitos en la ET."
+ },
+ {
+  "id": "JAE-ED2",
+  "norma": "ET 03.360.119.6",
+  "edicion": "2ª ed. (jun-2024)",
+  "area": "Juntas aislantes encoladas",
+  "cambio": "Adaptación completa a EN 16843.",
+  "efecto": "Leve",
+  "patron_resumen": "junta aislante",
+  "patron_codigo": "",
+  "partida_nueva": "No previsible."
+ }
+]
