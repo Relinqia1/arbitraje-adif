@@ -1,0 +1,28 @@
+~V|ANTIACO|FIEBDC-3/2020\21122026|motor-pruebas|\|ANSI|Proyecto sintético de prueba (inventado)|2|
+~K|\2\2\3\2\2\2\2\EUR\|0|
+~C|PRUEBA##||Proyecto sintético de señalización L-336 (prueba)|0|211226|0|
+~C|01#||SEÑALIZACIÓN|0|211226|0|
+~C|01.01#||Equipos de campo|0|211226|0|
+~C|01.02#||Armarios y energía|0|211226|0|
+~D|PRUEBA##|01\1\1\|
+~D|01#|01.01\1\1\01.02\1\1\|
+~C|USE0010010|ud|Suministro e instalación de señal luminosa alta de LED de 4 focos||211226|0|
+~T|USE0010010|Señal luminosa alta de LED. Incluye mástil, cimentación y conexionado. Fijación mediante tornillos a la cimentación.|
+~D|USE0010010|MNSE000001\1\1\MO00000001\1\6\MNTO000001\1\4\MNTU000001\1\4\%CI\1\3\|
+~M|01.01#\USE0010010|1\|3|\Señal E1 PK 120+450\1\\\\\Señal S2 PK 124+100\1\\\\\Señal E2 Benicarló\1\\\\|
+~C|UAG0020020|ud|Accionamiento eléctrico de aguja, incluso montaje||211226|0|
+~D|UAG0020020|MNAG000001\1\1\MO00000001\1\12\|
+~D|01.01#|USE0010010\1\3\UAG0020020\1\2\|
+~M|01.01#\UAG0020020|1\|2|\Aguja 1 PK 121+200\1\\\\\Aguja 2 PK 121+260\1\\\\|
+~C|UAR003W030|ud|Suministro y montaje de armario de equipos de señalización en campo||211226|0|
+~T|UAR003W030|Armario de intemperie. El armario se atornillará a la bancada de hormigón existente. Incluso tornillería y conexionado interior.|
+~D|UAR003W030|MNAR00W001\1\1\MNTO000001\1\4\MO00000001\1\8\|
+~D|01.02#|UAR003W030\1\2\|
+~M|01.02#\UAR003W030|1\|2|\Villafranca\1\\\\\Benicarló\1\\\\|
+~C|MNSE000001|ud|Señal luminosa alta LED 4 focos|4200|211226|3|
+~C|MNAG000001|ud|Accionamiento eléctrico de aguja|9800|211226|3|
+~C|MNAR00W001|ud|Armario intemperie señalización|2650|211226|3|
+~C|MNTO000001|ud|Tornillo M16x80 galvanizado|1.85|211226|3|
+~C|MNTU000001|ud|Tuerca M16 galvanizada|0.35|211226|3|
+~C|MO00000001|h|Oficial 1ª montador de señalización|28.5|211226|1|
+~C|%CI|%|Costes indirectos|3|211226|0|

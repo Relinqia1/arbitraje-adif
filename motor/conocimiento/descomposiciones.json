@@ -1,0 +1,204 @@
+{
+  "_nota": "Cadena actividad -> recursos que el presupuesto debería pagar -> requisitos de la norma. Las palabras de los recursos se buscan (sin acentos) en el resumen de los recursos del descompuesto y de las partidas. Los requisitos son PLANTILLAS de criterio propio (capa N) hasta que el experto normativo los ate a una norma, edición y apartado concretos: mientras 'norma' esté vacío el veredicto es 'calla' y se pide el dato.",
+  "atornillar": {
+    "verbos": [
+      "atornill",
+      "fijacion mediante tornill",
+      "anclaje con perno",
+      "anclar",
+      "fijar con tornill",
+      "fijado mediante perno",
+      "esparrag",
+      "taco quimico",
+      "taco de expansion"
+    ],
+    "recursos": {
+      "tornillo": [
+        "tornillo",
+        "perno",
+        "esparrago",
+        "varilla roscada",
+        "taco quimico",
+        "taco de expansion",
+        "anclaje"
+      ],
+      "arandela": [
+        "arandela"
+      ],
+      "tuerca": [
+        "tuerca"
+      ]
+    },
+    "requisitos": [
+      {
+        "id": "ATO-CALC",
+        "tipo": "calculo",
+        "texto": "Dimensionar el tornillo/anclaje (diámetro, calidad, longitud de empotramiento) para los esfuerzos de la pieza: peso, viento, vibración del paso de trenes, maniobra.",
+        "norma": "",
+        "apartado": ""
+      },
+      {
+        "id": "ATO-PAR",
+        "tipo": "ensayo",
+        "texto": "Par de apriete y, en anclajes a hormigón, ensayo de arrancamiento documentado.",
+        "norma": "",
+        "apartado": ""
+      },
+      {
+        "id": "ATO-POS",
+        "tipo": "ubicacion",
+        "texto": "Posición del punto de fijación dentro del armario o soporte según plano tipo (zona, distancias, separación de circuitos).",
+        "norma": "",
+        "apartado": ""
+      },
+      {
+        "id": "ATO-MAT",
+        "tipo": "material",
+        "texto": "Material y protección frente a corrosión (galvanizado, inoxidable) según ambiente.",
+        "norma": "",
+        "apartado": ""
+      }
+    ]
+  },
+  "hormigonar": {
+    "verbos": [
+      "hormigonad",
+      "hormigonar",
+      "macizo de hormigon",
+      "cimentacion de hormigon",
+      "dado de hormigon"
+    ],
+    "recursos": {
+      "hormigon": [
+        "hormigon"
+      ],
+      "encofrado": [
+        "encofrado"
+      ],
+      "excavacion": [
+        "excavacion"
+      ],
+      "armadura": [
+        "acero b500",
+        "armadura",
+        "malla electrosoldada"
+      ]
+    },
+    "requisitos": [
+      {
+        "id": "HOR-CALC",
+        "tipo": "calculo",
+        "texto": "Cálculo de la cimentación (vuelco, deslizamiento, hundimiento) para la carga del elemento.",
+        "norma": "",
+        "apartado": ""
+      }
+    ]
+  },
+  "tender_cable": {
+    "verbos": [
+      "tendido de cable",
+      "tender cable",
+      "tendido de manguera",
+      "tendido en canaleta",
+      "tendido en percha",
+      "tendido aereo"
+    ],
+    "recursos": {
+      "cable": [
+        "cable",
+        "manguera"
+      ],
+      "mano_obra_tendido": [
+        "tendido",
+        "oficial",
+        "peon"
+      ],
+      "conexionado": [
+        "conexionado",
+        "terminal",
+        "borna",
+        "empalme"
+      ]
+    },
+    "requisitos": [
+      {
+        "id": "CAB-IGN",
+        "tipo": "material",
+        "texto": "En túnel: cable libre de halógenos, no propagador de llama/incendio (comprobar túneles del terreno, no solo del anejo).",
+        "norma": "",
+        "apartado": ""
+      },
+      {
+        "id": "CAB-ARM",
+        "tipo": "material",
+        "texto": "Armadura/pantalla del cable según la edición vigente de la especificación de cables.",
+        "norma": "",
+        "apartado": ""
+      }
+    ]
+  },
+  "conexionar": {
+    "verbos": [
+      "conexionado",
+      "conexionar",
+      "se conexionar",
+      "cablear",
+      "cableado interior"
+    ],
+    "recursos": {
+      "terminales": [
+        "terminal",
+        "puntera"
+      ],
+      "bornas": [
+        "borna",
+        "regleta"
+      ],
+      "etiquetado": [
+        "etiquet",
+        "señalizador de cable",
+        "senalizador de cable"
+      ]
+    },
+    "requisitos": [
+      {
+        "id": "CON-POS",
+        "tipo": "ubicacion",
+        "texto": "Distribución de bornas y equipos dentro del armario según plano de cableado tipo.",
+        "norma": "",
+        "apartado": ""
+      }
+    ]
+  },
+  "poner_tierra": {
+    "verbos": [
+      "puesta a tierra",
+      "conectar a tierra",
+      "conexion equipotencial"
+    ],
+    "recursos": {
+      "pica": [
+        "pica"
+      ],
+      "conductor_tierra": [
+        "cable de cobre desnudo",
+        "conductor de tierra",
+        "cobre desnudo"
+      ],
+      "soldadura": [
+        "soldadura aluminotermica",
+        "grapa",
+        "conector"
+      ]
+    },
+    "requisitos": [
+      {
+        "id": "TIE-MED",
+        "tipo": "ensayo",
+        "texto": "Medición de la resistencia de puesta a tierra antes de tapar (obra oculta: aviso previo a la DO).",
+        "norma": "",
+        "apartado": ""
+      }
+    ]
+  }
+}

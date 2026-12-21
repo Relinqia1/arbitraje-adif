@@ -17,3 +17,6 @@ propuestas.json
 salida_*/
 __pycache__/
 .env
+
+# Fixtures sintéticos del motor (inventados, sin datos de cliente)
+!motor/tests/fixtures/*.bc3

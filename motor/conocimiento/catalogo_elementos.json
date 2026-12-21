@@ -1,0 +1,21 @@
+{
+  "_nota": "Tipos de elemento que se monta en señalización/CMS. 'patrones' son expresiones regulares (sin acentos, minúsculas) sobre el resumen o el texto. Ampliable por el curador.",
+  "senal": {"nombre": "Señal luminosa", "patrones": ["\\bsenal(es)? (luminosa|alta|baja|de led|enana)", "\\bsenal(es)? (de )?(entrada|salida|avanzada|retroceso|maniobra)"]},
+  "motor_aguja": {"nombre": "Accionamiento / motor de aguja", "patrones": ["\\b(motor|accionamiento|maquina de maniobra)(es)? (electrico )?(de )?aguja", "\\bcfaw\\d+"]},
+  "timoneria": {"nombre": "Timonería / varillaje de aguja", "patrones": ["\\btimoneria", "\\bvarillaje"]},
+  "comprobador": {"nombre": "Comprobador de posición", "patrones": ["\\bcomprobador(es)?"]},
+  "circuito_via": {"nombre": "Circuito de vía", "patrones": ["\\bcircuito(s)? de via"]},
+  "contador_ejes": {"nombre": "Contador de ejes", "patrones": ["\\bcontador(es)? de ejes", "\\bpedal(es)? (de )?contador"]},
+  "baliza": {"nombre": "Baliza ASFA / ERTMS", "patrones": ["\\bbaliza(s)?", "\\beurobaliza"]},
+  "armario": {"nombre": "Armario / caseta de equipos", "patrones": ["\\barmario(s)?", "\\bcaseta(s)? (de )?(equipos|senalizacion)"]},
+  "enclavamiento": {"nombre": "Enclavamiento", "patrones": ["\\benclavamiento(s)?", "\\bence\\b"]},
+  "edificio_tecnico": {"nombre": "Edificio técnico", "patrones": ["\\bedificio(s)? tecnico", "\\bshelter"]},
+  "cable": {"nombre": "Cable", "patrones": ["\\bcable(s)? ", "\\bmanguera"]},
+  "canalizacion": {"nombre": "Canalización / canaleta / zanja", "patrones": ["\\bcanaleta", "\\bcanalizacion", "\\bzanja", "\\bprisma de tubos", "\\barqueta"]},
+  "cimentacion": {"nombre": "Cimentación / bancada / macizo", "patrones": ["\\bcimentacion", "\\bmacizo", "\\bbancada", "\\bdado de hormigon"]},
+  "puesta_tierra": {"nombre": "Puesta a tierra", "patrones": ["\\bpuesta(s)? a tierra", "\\bpica(s)? de tierra"]},
+  "malla": {"nombre": "Malla / pantalla antivandálica", "patrones": ["\\bmalla antivandalica", "\\bpantalla antivandalica", "\\bmalla de proteccion"]},
+  "dco": {"nombre": "Detector de caída de objetos", "patrones": ["\\bdetector(es)? de caida de objetos", "\\bdco\\b"]},
+  "energia": {"nombre": "Energía de señalización (SAI, transformador, grupo)", "patrones": ["\\bsai\\b", "\\btransformador", "\\bgrupo electrogeno", "\\bcuadro electrico"]},
+  "ctc": {"nombre": "CTC / telemando", "patrones": ["\\bctc\\b", "\\btelemando"]}
+}

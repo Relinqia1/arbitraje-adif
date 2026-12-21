@@ -1,0 +1,13 @@
+MEMORIA DESCRIPTIVA (texto sintético de prueba, inventado)
+
+1. Objeto
+El presente proyecto define las instalaciones de señalización de la Línea 336, tramo Villafranca - Benicarló, entre los PK 120+300 y 128+750.
+
+2. Descripción de las obras
+Se instalarán 3 señales luminosas altas de LED y 2 accionamientos eléctricos de aguja en la estación de Villafranca.
+Se realizará el suministro e instalación de 4 contadores de ejes para la detección del tramo.
+Los armarios de equipos se atornillarán a la bancada existente.
+Los cables se dispondrán mediante tendido de cable en canaleta existente.
+
+3. Normativa
+Se cumplirá la ET 03.365.405.4 edición 3, la NAG 9-0-0.0 y la UNE-EN 50126.
