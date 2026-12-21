@@ -37,29 +37,59 @@ recursos que el presupuesto debería pagar y en las obligaciones de la norma sob
             u = ", ".join(e.ubicaciones[:5]) or ", ".join(formato_pk(p) for p in e.pks[:5])
             return u, e.pks
 
-        # 1 · recursos que la actividad implica y nadie paga
+        # 1 · recursos que la actividad implica y el descompuesto no paga.
+        # Un hallazgo por verbo y recurso que falta, con todas las partidas afectadas: es la forma
+        # en que se reclama (una misma omisión repetida en N unidades).
         agrupa: dict[tuple, list] = {}
+        incluye: dict[str, list] = {}
         for v in f.vinculos:
             if v.estado in ("no_encontrado", "solo_texto"):
                 a = acts[v.actividad_id]
-                agrupa.setdefault((a.verbo, a.elemento_id, v.estado), []).append((a, v))
-        for (verbo, eid, estado), lst in agrupa.items():
-            a = lst[0][0]
-            e = els.get(eid)
-            recursos = sorted({v.recurso_esperado for _, v in lst})
-            u, pks = ubic(e)
-            partidas = ", ".join(e.partidas) if e and e.partidas else "ninguna partida asociada"
+                if a.verbo == "incluye":
+                    incluye.setdefault(a.fuente.partida, []).append(a)
+                    continue
+                agrupa.setdefault((a.verbo, v.recurso_esperado, v.estado), []).append(a)
+        for (verbo, recurso, estado), lst in sorted(agrupa.items()):
+            partidas = list(dict.fromkeys(a.fuente.partida or c for a in lst
+                                          for c in (els[a.elemento_id].partidas if a.elemento_id else [""]) if (a.fuente.partida or c)))
+            sin_partida = [a for a in lst if not a.fuente.partida and not (a.elemento_id and els[a.elemento_id].partidas)]
+            importe = sum(f.partidas[c].importe for c in partidas if c in f.partidas)
+            pks = [p for a in lst if a.elemento_id for p in els[a.elemento_id].pks]
+            ej = lst[:3]
             h = self.hallazgo(
-                ctx, prefijo="C", titulo=f"«{verbo}» {('en ' + e.tipo) if e else ''}: el presupuesto no paga {', '.join(recursos)}",
-                pieza=e.descripcion if e else a.objeto, ubicacion=u, pks=pks,
-                dice_proyecto=f"{a.fuente.etiqueta()}: «{a.fuente.cita}»",
-                paga_presupuesto=(f"{partidas}: el descompuesto no incluye {', '.join(recursos)}"
+                ctx, prefijo="C",
+                titulo=(f"«{verbo}» sin {recurso} en el descompuesto · {len(partidas)} partida(s)"
+                        + (f" + {len(sin_partida)} cita(s) sin partida" if sin_partida else "")
+                        + (" · el texto sí lo nombra" if estado == "solo_texto" else "")),
+                pieza=", ".join(sorted({els[a.elemento_id].tipo for a in lst if a.elemento_id})) or verbo,
+                pks=pks[:50], ubicacion=f"{len(pks)} PK en mediciones" if pks else "",
+                dice_proyecto="; ".join(f"{a.fuente.etiqueta()}: «{a.fuente.cita[:140]}»" for a in ej),
+                paga_presupuesto=(f"{', '.join(partidas[:12])}{'…' if len(partidas) > 12 else ''}: el descompuesto no incluye "
+                                  f"{recurso}. Importe de esas partidas: {importe:,.2f} €"
                                   + (" (el texto de la partida sí lo nombra)" if estado == "solo_texto" else "")),
-                que_hacer=f"Comprobar si {', '.join(recursos)} está(n) en otra partida o en medios auxiliares; si no, precio nuevo.",
+                que_hacer=f"Ver si {recurso} va incluido en un material compuesto o en un auxiliar; si no, precio nuevo.",
                 solidez="baja" if estado == "solo_texto" else "",
                 objecion="Adif: «está incluido en el precio de la unidad»" if estado == "solo_texto" else "",
-                fuentes=[a.fuente.etiqueta()] + ([f"BC3 {c}" for c in e.partidas] if e else []),
-                pregunta="¿Lo paga otra partida o un auxiliar? Revisar descompuestos afines.")
+                fuentes=[a.fuente.etiqueta() for a in ej],
+                pregunta=f"¿{recurso} está dentro de un material compuesto (p. ej. «kit», «conjunto») del descompuesto?")
+            out.append(h)
+
+        # 1b · el texto de la partida dice que incluye un componente y el descompuesto no lo paga
+        for cod, lst in incluye.items():
+            p = f.partidas[cod]
+            faltan = list(dict.fromkeys(a.objeto for a in lst))
+            lst = list({a.fuente.cita: a for a in lst}.values())
+            e = els.get(lst[0].elemento_id)
+            u, pks = ubic(e)
+            h = self.hallazgo(
+                ctx, prefijo="T", titulo=f"{cod}: el texto incluye {', '.join(faltan)} y el descompuesto no lo paga",
+                pieza=p.resumen[:200], ubicacion=u, pks=pks,
+                dice_proyecto="; ".join(f"{a.fuente.etiqueta()}: «{a.fuente.cita[:200]}»" for a in lst[:3]),
+                paga_presupuesto=(f"{cod} · {p.medicion:g} {p.unidad} × {p.precio or 0:,.2f} € = {p.importe:,.2f} €. "
+                                  f"Recursos: " + "; ".join(f"{r.codigo} {r.resumen[:50]} ({r.rendimiento:g})" for r in p.recursos[:10])),
+                que_hacer=f"Confirmar en plano o pedido si {', '.join(faltan)} es necesario y si lo cubre otro recurso; si no, recalcular el descompuesto.",
+                fuentes=[a.fuente.etiqueta() for a in lst[:3]] + [f"BC3 {cod}"],
+                pregunta="¿Lo cubre un material compuesto del descompuesto o lo paga otra partida?")
             out.append(h)
 
         # 2 · requisitos normativos de las actividades sin partida que los pague

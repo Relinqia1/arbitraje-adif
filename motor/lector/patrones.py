@@ -112,7 +112,7 @@ def normas(texto: str) -> list[tuple[str, str]]:
 # --- Acción sobre el elemento -------------------------------------------------------
 def accion(texto: str) -> str:
     t = normaliza(texto)
-    if re.search(r"\b(desmontaje|desmontar|retirada|levante)\b", t):
+    if re.search(r"\b(desmontajes?|desmontar|retirada|levantes?)\b", t):
         return "desmontaje"
     if re.search(r"\b(sustitucion|sustituir|reposicion|renovacion)\b", t):
         return "sustitucion"
@@ -120,6 +120,9 @@ def accion(texto: str) -> str:
         return "modificacion"
     return "nuevo"
 
+
+CAPITULO_SERVICIO = re.compile(r"\b(ingenieria|pruebas|puesta en servicio|rams|documentacion|formacion|seguridad y salud"
+                               r"|residuos|integracion ambiental|bim|software|asistencia tecnica)\b")
 
 ES_MONTAJE = re.compile(r"\b(suministro|instalacion|montaje|colocacion|tendido|ejecucion|nuevo|nueva|implantacion)\b")
 
@@ -134,6 +137,12 @@ def catalogo_elementos() -> dict:
 @lru_cache(maxsize=None)
 def descomposiciones() -> dict:
     d = json.loads((CONOCIMIENTO / "descomposiciones.json").read_text(encoding="utf-8"))
+    return {k: v for k, v in d.items() if not k.startswith("_")}
+
+
+@lru_cache(maxsize=None)
+def componentes() -> dict:
+    d = json.loads((CONOCIMIENTO / "componentes.json").read_text(encoding="utf-8"))
     return {k: v for k, v in d.items() if not k.startswith("_")}
 
 

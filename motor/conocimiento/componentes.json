@@ -1,0 +1,67 @@
+{
+  "_nota": "Componentes que el texto de una partida (resumen, texto del BC3 o artículo del pliego) dice que incluye. Si el texto los nombra y ningún recurso del descompuesto los paga, hay una incoherencia texto/descompuesto (señal de alarma del CLAUDE.md). Clave = componente; valor = raíces que se buscan (sin acentos) en el texto y en los recursos. No se incluyen palabras que suelen indicar dónde va la unidad (canaleta, armario, arqueta, tapa, soporte), porque darían falsos positivos.",
+  "timoneria": [
+    "timoneria",
+    "varillaje",
+    "varilla de maniobra"
+  ],
+  "anclaje": [
+    "anclaje",
+    "perno",
+    "esparrago",
+    "taco quimico"
+  ],
+  "bastidor": [
+    "bastidor",
+    "palastro"
+  ],
+  "candado": [
+    "candado"
+  ],
+  "caja de bornas": [
+    "caja de bornas",
+    "caja bornas"
+  ],
+  "comprobador": [
+    "comprobador"
+  ],
+  "cerrojo": [
+    "cerrojo"
+  ],
+  "calefactor": [
+    "calefactor"
+  ],
+  "pedestal": [
+    "pedestal"
+  ],
+  "herrajes": [
+    "herraje"
+  ],
+  "regletas": [
+    "regleta"
+  ],
+  "tornilleria": [
+    "tornilleria",
+    "tornillo"
+  ],
+  "mastil": [
+    "mastil"
+  ],
+  "cimentacion": [
+    "cimentacion",
+    "macizo",
+    "dado de hormigon"
+  ],
+  "pescante": [
+    "pescante"
+  ],
+  "puesta a tierra": [
+    "puesta a tierra",
+    "pica"
+  ],
+  "rotulado": [
+    "rotulado",
+    "rotulo",
+    "etiquet"
+  ]
+}

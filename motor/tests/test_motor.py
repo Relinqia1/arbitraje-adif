@@ -55,6 +55,14 @@ def test_ficha_alcance_inventario_y_cadena():
     assert "ET 03.365.405.4" in [n.codigo for n in f.normas]
 
 
+def test_texto_incluye_y_descompuesto_no_paga():
+    """Caso tipo timonerías del 0317: el texto dice «con 2 timonerías», el descompuesto no las paga."""
+    f = leer_proyecto([BC3], codigo="PRUEBA")
+    inc = {a.objeto: a.id for a in f.actividades if a.verbo == "incluye" and a.fuente.partida == "UAG0020020"}
+    est = {v.recurso_esperado: v.estado for v in f.vinculos if v.actividad_id in inc.values()}
+    assert est == {"timoneria": "no_encontrado", "bastidor": "pagado"}
+
+
 def test_orquestador_registro(tmp_path):
     db = tmp_path / "r.sqlite"
     ctx = Contexto(registro=Registro(str(db)), entradas=[str(BC3), str(MEM)], codigo="PRUEBA")
@@ -63,6 +71,7 @@ def test_orquestador_registro(tmp_path):
     assert len({h.id for h in hs}) == len(hs)
     titulos = " | ".join(h.titulo for h in hs)
     assert "arandela" in titulos and "contador_ejes" in titulos
+    assert any(h.id.startswith("T") and "timoneria" in h.titulo for h in hs)
     calc = next(h for h in hs if h.titulo.startswith("ATO-CALC"))
     assert calc.bloque == 2 and calc.veredicto == "calla" and calc.pregunta
     # persiste y se relee

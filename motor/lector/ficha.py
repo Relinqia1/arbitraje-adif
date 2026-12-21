@@ -23,6 +23,7 @@ from .pdf import leer_pdf, leer_texto
 def leer_proyecto(rutas: Iterable[str | Path], codigo: str = "") -> FichaProyecto:
     ficha = FichaProyecto(codigo=codigo)
     paginas: list[tuple[str, int, str]] = []        # (documento, página, texto)
+    tipos: dict[str, str] = {}                      # documento -> tipo (memoria, anejo, pliego...)
     for r in map(Path, rutas):
         ext = r.suffix.lower()
         if ext == ".bc3":
@@ -43,22 +44,79 @@ def leer_proyecto(rutas: Iterable[str | Path], codigo: str = "") -> FichaProyect
                 ficha.avisos.append(f"{r.name}: {len(doc.sin_texto)} página(s) sin texto (escaneadas): "
                                     f"{doc.sin_texto[:10]}{'…' if len(doc.sin_texto) > 10 else ''}")
             paginas += [(r.name, i, t) for i, t in enumerate(pags, 1)]
+            tipos[r.name] = doc.tipo
         elif ext in (".txt", ".md"):
             doc, pags = leer_texto(r)
             ficha.documentos.append(doc)
             paginas += [(r.name, i, t) for i, t in enumerate(pags, 1)]
+            tipos[r.name] = doc.tipo
         else:
             ficha.avisos.append(f"{r.name}: formato no soportado todavía ({ext})")
 
+    frases = _frases(ficha, paginas, tipos)
     # Los PDF cortan las frases en líneas: se unen las líneas que no acaban en punto.
     paginas = [(d, pg, re.sub(r"(?<![.:;])[ \t]*\n(?!\s*\n)", " ", t)) for d, pg, t in paginas]
-    _alcance(ficha, paginas)
+    if not ficha.titulo:
+        ficha.titulo = next((x.titulo for x in ficha.documentos if x.tipo == "memoria" and x.titulo), "")
+    # El pliego es en buena parte texto genérico (otras líneas, otros tramos): no define el alcance.
+    _alcance(ficha, [x for x in paginas if tipos.get(x[0]) != "pliego"])
     _normas(ficha, paginas)
-    _elementos(ficha, paginas)
-    _actividades(ficha, paginas)
+    _elementos(ficha, frases)
+    _actividades(ficha, frases)
+    _componentes(ficha, frases)
     _vinculos(ficha)
     _requisitos(ficha)
     return ficha
+
+
+# ---------------------------------------------------------------- frases con su partida
+# El código de la partida abre el apartado, solo o tras «ARTÍCULO III.1.5.1.» (formato del pliego de Adif).
+_CODIGO_LINEA = re.compile(r"^\s*(?:ART[ÍI]CULO\s+[0-9IVXLC.]+\s+)?([A-Za-z0-9%_]{6,16})\b", re.I)
+
+
+def _frases(ficha: FichaProyecto, paginas, tipos):
+    """Parte los documentos en frases y ata cada frase a la partida del BC3 cuyo apartado la contiene.
+
+    El pliego (y los anejos de justificación de precios) va por unidades: cada apartado empieza
+    con el código de la partida. Desde esa línea hasta el siguiente código, el texto describe esa
+    partida. Así «atornillar» en el apartado de CFA040cbb se cruza con el descompuesto de CFA040cbb.
+    """
+    idx = {k.lower(): k for k in ficha.partidas if len(k) >= 6}
+    out = []
+    actual, doc_actual = "", None
+    for doc, pg, t in paginas:
+        if doc != doc_actual:
+            actual, doc_actual = "", doc
+        buf = []
+
+        def vacia():
+            if buf:
+                texto = " ".join(buf)
+                for fr in re.split(r"(?<=[.;])\s+", texto):
+                    if len(fr.strip()) > 8:
+                        out.append(Frase(doc, tipos.get(doc, ""), pg, fr.strip(), actual))
+                buf.clear()
+
+        for linea in t.splitlines():
+            m = _CODIGO_LINEA.match(linea)
+            if m and m.group(1).lower() in idx:
+                vacia()
+                actual = idx[m.group(1).lower()]
+            buf.append(linea.strip())
+            if not linea.strip():
+                vacia()
+        vacia()
+    return out
+
+
+class Frase:
+    __slots__ = ("doc", "tipo_doc", "pagina", "texto", "partida")
+
+    def __init__(self, doc, tipo_doc, pagina, texto, partida):
+        self.doc, self.tipo_doc, self.pagina, self.texto, self.partida = doc, tipo_doc, pagina, texto, partida
+
+    def fuente(self) -> Fuente:
+        return Fuente(self.doc, self.pagina, self.partida, re.sub(r"\s+", " ", self.texto)[:300])
 
 
 # ---------------------------------------------------------------- 1 · alcance
@@ -126,68 +184,127 @@ def _normas(ficha: FichaProyecto, paginas):
 
 
 # ---------------------------------------------------------------- 2 · lo que se monta
-def _elementos(ficha: FichaProyecto, paginas):
+def _elementos(ficha: FichaProyecto, frases):
     n = 0
     por_tipo: dict[str, list[Elemento]] = {}
+    por_partida: dict[str, Elemento] = {}
     for p in ficha.partidas.values():
-        tipo = patrones.tipo_elemento(p.resumen) or patrones.tipo_elemento(p.texto[:400])
-        if not tipo:
-            continue
+        cap = p.capitulo[-1] if p.capitulo else ""
+        if patrones.CAPITULO_SERVICIO.search(patrones.normaliza(cap)):
+            continue                      # ingeniería, pruebas, RAMS, documentación, SyS, residuos...
+        # Todo lo físico entra en el inventario; si el catálogo no lo conoce queda como «otro» con su capítulo.
+        tipo = patrones.tipo_elemento(p.resumen) or patrones.tipo_elemento(cap) or "otro"
         n += 1
         ubic = [m.ubicacion for m in p.lineas_medicion if m.ubicacion]
-        e = Elemento(id=f"E{n:03d}", tipo=tipo, descripcion=p.resumen, accion=patrones.accion(p.resumen),
+        acc = patrones.accion(p.resumen)
+        if acc == "nuevo" and patrones.accion(cap) == "desmontaje":
+            acc = "desmontaje"
+        e = Elemento(id=f"E{n:03d}", tipo=tipo, descripcion=p.resumen, accion=acc,
                      cantidad=p.medicion, unidad=p.unidad, ubicaciones=list(dict.fromkeys(ubic)),
                      pks=[m.pk for m in p.lineas_medicion if m.pk is not None],
                      partidas=[p.codigo], fuentes=[fuente_partida(p)])
         ficha.elementos.append(e)
         por_tipo.setdefault(tipo, []).append(e)
+        por_partida[p.codigo] = e
 
-    # Lo que los documentos dicen que se monta: si el tipo ya está en el presupuesto se añade
-    # la cita; si no, queda como elemento SIN partida (posible hueco para el agente de alcance).
-    for doc, pg, t in paginas:
-        for frase in re.split(r"(?<=[.;])\s+|\n", t):
-            nf = patrones.normaliza(frase)
-            if not patrones.ES_MONTAJE.search(nf):
-                continue
-            tipo = patrones.tipo_elemento(frase)
-            if not tipo:
-                continue
-            fu = Fuente(doc, pg, cita=re.sub(r"\s+", " ", frase).strip()[:300])
-            if tipo in por_tipo:
-                for e in por_tipo[tipo]:
-                    if len(e.fuentes) < 6:
-                        e.fuentes.append(fu)
-                continue
-            n += 1
-            e = Elemento(id=f"E{n:03d}", tipo=tipo, descripcion=fu.cita, accion=patrones.accion(frase),
-                         pks=patrones.pks(frase), fuentes=[fu])
-            ficha.elementos.append(e)
-            por_tipo[tipo] = [e]
+    # Lo que los documentos dicen que se monta. Si la frase está en el apartado de una partida, se
+    # cita en ese elemento. Si no (memoria, anejos) y el tipo no está en el presupuesto, queda como
+    # elemento SIN partida: posible hueco de alcance. El pliego sin partida es texto genérico: se ignora.
+    for fr in frases:
+        if fr.partida:
+            e = por_partida.get(fr.partida)
+            if e and len(e.fuentes) < 6 and patrones.ES_MONTAJE.search(patrones.normaliza(fr.texto)):
+                e.fuentes.append(fr.fuente())
+            continue
+        if fr.tipo_doc == "pliego":
+            continue
+        nf = patrones.normaliza(fr.texto)
+        if not patrones.ES_MONTAJE.search(nf):
+            continue
+        tipo = patrones.tipo_elemento(fr.texto)
+        if not tipo:
+            continue
+        fu = fr.fuente()
+        if tipo in por_tipo:
+            for e in por_tipo[tipo]:
+                if len(e.fuentes) < 6:
+                    e.fuentes.append(fu)
+            continue
+        n += 1
+        e = Elemento(id=f"E{n:03d}", tipo=tipo, descripcion=fu.cita, accion=patrones.accion(fr.texto),
+                     pks=patrones.pks(fr.texto), fuentes=[fu])
+        ficha.elementos.append(e)
+        por_tipo[tipo] = [e]
 
 
 # ---------------------------------------------------------------- 3 · cadena proyecto -> presupuesto -> norma
-def _actividades(ficha: FichaProyecto, paginas):
+def _actividades(ficha: FichaProyecto, frases):
+    """Verbos de obra. Sólo se guardan los que se pueden atar a algo: a una partida (texto de la
+    partida o apartado del pliego) o a un tipo de elemento nombrado en la frase."""
     n = 0
     vistos = set()
-    por_tipo = {}
+    el_partida = {c: e for e in ficha.elementos for c in e.partidas}
+    el_tipo = {}
     for e in ficha.elementos:
-        por_tipo.setdefault(e.tipo, e)
-    fuentes = [(Fuente(d, pg), t) for d, pg, t in paginas]
-    fuentes += [(fuente_partida(p), p.texto) for p in ficha.partidas.values() if p.texto]
-    for fu, t in fuentes:
+        el_tipo.setdefault(e.tipo, e)
+    fuentes = [(fr.fuente(), fr.texto, fr.tipo_doc) for fr in frases]
+    fuentes += [(fuente_partida(p, p.texto), p.texto, "bc3") for p in ficha.partidas.values() if p.texto]
+    for fu, t, tipo_doc in fuentes:
+        if not fu.partida and tipo_doc == "pliego":
+            continue
         for verbo, frase in patrones.verbos(t):
-            # En el texto de una partida, el elemento es el de la partida; en un documento, el que nombra la frase.
-            tipo = next((e.tipo for e in ficha.elementos if fu.partida in e.partidas), "") if fu.partida else ""
-            tipo = tipo or patrones.tipo_elemento(frase)
-            el = por_tipo.get(tipo)
-            clave = (verbo, el.id if el else frase[:60], fu.documento, fu.pagina, fu.partida)
+            if fu.partida:
+                el = el_partida.get(fu.partida)
+                objeto = el.tipo if el else fu.partida
+            else:
+                tipo = patrones.tipo_elemento(frase)
+                el = el_tipo.get(tipo)
+                objeto = tipo or frase[:80]
+            clave = (verbo, fu.partida or (el.id if el else frase[:60]))
             if clave in vistos:
                 continue
             vistos.add(clave)
             n += 1
             ficha.actividades.append(Actividad(
-                id=f"A{n:03d}", verbo=verbo, objeto=tipo or frase[:80], elemento_id=el.id if el else "",
+                id=f"A{n:03d}", verbo=verbo, objeto=objeto, elemento_id=el.id if el else "",
                 fuente=Fuente(fu.documento, fu.pagina, fu.partida, frase)))
+
+
+def _componentes(ficha: FichaProyecto, frases):
+    """«Incluye X, Y y Z»: componentes que el texto de cada partida promete. Se miran el resumen,
+    el texto del BC3 y las primeras frases de su apartado en el pliego (el título del artículo)."""
+    comp = patrones.componentes()
+    textos: dict[str, list[Fuente]] = {}
+    for p in ficha.partidas.values():
+        textos.setdefault(p.codigo, []).append(fuente_partida(p, p.resumen + ". " + p.texto[:600]))
+    vistos_doc: dict[str, int] = {}
+    citas_vistas: set[tuple[str, str]] = {(p.codigo, f.cita) for p in ficha.partidas.values() for f in textos[p.codigo]}
+    for fr in frases:
+        if fr.partida and vistos_doc.get(fr.partida + fr.doc, 0) < 2:   # título del artículo
+            vistos_doc[fr.partida + fr.doc] = vistos_doc.get(fr.partida + fr.doc, 0) + 1
+            fu = fr.fuente()
+            if (fr.partida, fu.cita) not in citas_vistas:
+                citas_vistas.add((fr.partida, fu.cita))
+                textos[fr.partida].append(fu)
+    n = len(ficha.actividades)
+    for cod, fuentes in textos.items():
+        p = ficha.partidas[cod]
+        if patrones.CAPITULO_SERVICIO.search(patrones.normaliza(p.capitulo[-1] if p.capitulo else "")):
+            continue
+        hechos = set()
+        for fu in fuentes:
+            t = patrones.normaliza(fu.cita)
+            for nombre, raices in comp.items():
+                if nombre in hechos or not any(r in t for r in raices):
+                    continue
+                if re.search(r"\b(sin|excepto|no incluye|excluid[oa]s?)\b[^.]{0,40}" + re.escape(raices[0]), t):
+                    continue
+                hechos.add(nombre)
+                n += 1
+                ficha.actividades.append(Actividad(
+                    id=f"A{n:03d}", verbo="incluye", objeto=nombre,
+                    elemento_id=next((e.id for e in ficha.elementos if cod in e.partidas), ""),
+                    fuente=Fuente(fu.documento, fu.pagina, cod, fu.cita)))
 
 
 def _vinculos(ficha: FichaProyecto):
@@ -200,7 +317,9 @@ def _vinculos(ficha: FichaProyecto):
             alcance = el[a.elemento_id].partidas
         else:
             alcance = list(ficha.partidas)
-        for recurso, palabras in desc[a.verbo]["recursos"].items():
+        esperados = ({a.objeto: patrones.componentes()[a.objeto]} if a.verbo == "incluye"
+                     else desc[a.verbo]["recursos"])
+        for recurso, palabras in esperados.items():
             v = Vinculo(actividad_id=a.id, recurso_esperado=recurso)
             texto_menciona = []
             for cod in alcance:
@@ -208,9 +327,10 @@ def _vinculos(ficha: FichaProyecto):
                 if not p:
                     continue
                 for r in p.recursos:
-                    if any(w in patrones.normaliza(r.resumen) for w in palabras):
+                    # Un recurso con rendimiento 0 está en el descompuesto pero no se paga.
+                    if (r.rendimiento or 0) * (r.factor or 0) > 0 and any(w in patrones.normaliza(r.resumen) for w in palabras):
                         v.encontrado_en.append(f"{cod}/{r.codigo}")
-                if any(w in patrones.normaliza(p.resumen + " " + p.texto) for w in palabras):
+                if a.verbo != "incluye" and any(w in patrones.normaliza(p.resumen + " " + p.texto) for w in palabras):
                     texto_menciona.append(cod)
             if v.encontrado_en:
                 v.estado = "pagado"
@@ -227,7 +347,7 @@ def _vinculos(ficha: FichaProyecto):
 def _requisitos(ficha: FichaProyecto):
     desc = patrones.descomposiciones()
     for verbo in dict.fromkeys(a.verbo for a in ficha.actividades):
-        for r in desc[verbo].get("requisitos", []):
+        for r in desc.get(verbo, {}).get("requisitos", []):
             ficha.requisitos.append(Requisito(
                 id=r["id"], norma=r.get("norma", ""), apartado=r.get("apartado", ""), texto=r["texto"],
                 tipo=r["tipo"], aplica_a=verbo, veredicto="exige" if r.get("norma") else "calla"))

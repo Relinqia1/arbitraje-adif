@@ -1,21 +1,223 @@
 {
-  "_nota": "Tipos de elemento que se monta en señalización/CMS. 'patrones' son expresiones regulares (sin acentos, minúsculas) sobre el resumen o el texto. Ampliable por el curador.",
-  "senal": {"nombre": "Señal luminosa", "patrones": ["\\bsenal(es)? (luminosa|alta|baja|de led|enana)", "\\bsenal(es)? (de )?(entrada|salida|avanzada|retroceso|maniobra)"]},
-  "motor_aguja": {"nombre": "Accionamiento / motor de aguja", "patrones": ["\\b(motor|accionamiento|maquina de maniobra)(es)? (electrico )?(de )?aguja", "\\bcfaw\\d+"]},
-  "timoneria": {"nombre": "Timonería / varillaje de aguja", "patrones": ["\\btimoneria", "\\bvarillaje"]},
-  "comprobador": {"nombre": "Comprobador de posición", "patrones": ["\\bcomprobador(es)?"]},
-  "circuito_via": {"nombre": "Circuito de vía", "patrones": ["\\bcircuito(s)? de via"]},
-  "contador_ejes": {"nombre": "Contador de ejes", "patrones": ["\\bcontador(es)? de ejes", "\\bpedal(es)? (de )?contador"]},
-  "baliza": {"nombre": "Baliza ASFA / ERTMS", "patrones": ["\\bbaliza(s)?", "\\beurobaliza"]},
-  "armario": {"nombre": "Armario / caseta de equipos", "patrones": ["\\barmario(s)?", "\\bcaseta(s)? (de )?(equipos|senalizacion)"]},
-  "enclavamiento": {"nombre": "Enclavamiento", "patrones": ["\\benclavamiento(s)?", "\\bence\\b"]},
-  "edificio_tecnico": {"nombre": "Edificio técnico", "patrones": ["\\bedificio(s)? tecnico", "\\bshelter"]},
-  "cable": {"nombre": "Cable", "patrones": ["\\bcable(s)? ", "\\bmanguera"]},
-  "canalizacion": {"nombre": "Canalización / canaleta / zanja", "patrones": ["\\bcanaleta", "\\bcanalizacion", "\\bzanja", "\\bprisma de tubos", "\\barqueta"]},
-  "cimentacion": {"nombre": "Cimentación / bancada / macizo", "patrones": ["\\bcimentacion", "\\bmacizo", "\\bbancada", "\\bdado de hormigon"]},
-  "puesta_tierra": {"nombre": "Puesta a tierra", "patrones": ["\\bpuesta(s)? a tierra", "\\bpica(s)? de tierra"]},
-  "malla": {"nombre": "Malla / pantalla antivandálica", "patrones": ["\\bmalla antivandalica", "\\bpantalla antivandalica", "\\bmalla de proteccion"]},
-  "dco": {"nombre": "Detector de caída de objetos", "patrones": ["\\bdetector(es)? de caida de objetos", "\\bdco\\b"]},
-  "energia": {"nombre": "Energía de señalización (SAI, transformador, grupo)", "patrones": ["\\bsai\\b", "\\btransformador", "\\bgrupo electrogeno", "\\bcuadro electrico"]},
-  "ctc": {"nombre": "CTC / telemando", "patrones": ["\\bctc\\b", "\\btelemando"]}
+  "_nota": "Tipos de elemento que se monta en señalización/CMS. 'patrones' son expresiones regulares (sin acentos, minúsculas) sobre el resumen o el texto. Ampliable por el curador. Se clasifica por el RESUMEN de la partida y, si no encaja, por el nombre de su capítulo. El orden importa: el primero que encaja gana.",
+  "equipo_enclavamiento": {
+    "nombre": "Equipo / módulo de enclavamiento o puesto local",
+    "patrones": [
+      "^(suministro y montaje de )?(modulo|bastidor|rack|registrador|tarjeta|firewall de enclavamiento|puesto de mando local)",
+      "\\bmodulo (central|de \\d+|de mando|de control|de comunicaciones)"
+    ]
+  },
+  "senal": {
+    "nombre": "Señal luminosa",
+    "patrones": [
+      "\\bsenal(es)? (luminosa|alta|baja|de led|enana)",
+      "\\bsenal(es)? (de )?(entrada|salida|avanzada|retroceso|maniobra)",
+      "\\bsenal (alfanumerica|indicadora)|\\bconjunto indicadora"
+    ]
+  },
+  "motor_aguja": {
+    "nombre": "Accionamiento / motor de aguja",
+    "patrones": [
+      "\\b(motor|accionamiento|maquina de maniobra)(es)? (electrico )?(de )?aguja",
+      "\\bcfaw\\d+"
+    ]
+  },
+  "timoneria": {
+    "nombre": "Timonería / varillaje de aguja",
+    "patrones": [
+      "\\btimoneria",
+      "\\bvarillaje"
+    ]
+  },
+  "comprobador": {
+    "nombre": "Comprobador de posición",
+    "patrones": [
+      "\\bcomprobador(es)?"
+    ]
+  },
+  "circuito_via": {
+    "nombre": "Circuito de vía",
+    "patrones": [
+      "\\bcircuito(s)? de via"
+    ]
+  },
+  "contador_ejes": {
+    "nombre": "Contador de ejes",
+    "patrones": [
+      "\\bcontador(es)? de ejes",
+      "\\bpedal(es)? (de )?contador"
+    ]
+  },
+  "baliza": {
+    "nombre": "Baliza ASFA / ERTMS",
+    "patrones": [
+      "\\bbaliza(s)?",
+      "\\beurobaliza"
+    ]
+  },
+  "senalizacion_fija": {
+    "nombre": "Señalización fija (placas, pantallas, carteles, postes)",
+    "patrones": [
+      "\\bplaca (indicativa|rectangular|cuadrada|hexagonal)",
+      "\\bpantallas? de proximidad",
+      "\\bcartel",
+      "\\bposte upn"
+    ]
+  },
+  "cerrojo": {
+    "nombre": "Cerrojo / calce descarrilador / indicador de agujas",
+    "patrones": [
+      "\\bcerrojo",
+      "\\bcalce descarrilador",
+      "\\bindicador de posicion de aguja"
+    ]
+  },
+  "junta_pedal": {
+    "nombre": "Junta inductiva / pedal / conexión de vía",
+    "patrones": [
+      "\\bjunta inductiva",
+      "\\bpedal",
+      "\\bconexion de via",
+      "\\bunidad de conexion"
+    ]
+  },
+  "caja_terminales": {
+    "nombre": "Caja de terminales / caja general",
+    "patrones": [
+      "\\bcaja (de terminales|general)"
+    ]
+  },
+  "empalme": {
+    "nombre": "Empalme / caja de empalme / conectorización",
+    "patrones": [
+      "\\bempalme",
+      "\\bconectorizacion",
+      "\\brepartidor",
+      "\\bcaja (de )?segregacion",
+      "\\bmedidas opticas",
+      "\\bunidad de (seleccion|control y comunicaciones)"
+    ]
+  },
+  "calefactor": {
+    "nombre": "Calefactor de agujas",
+    "patrones": [
+      "\\bcalefactor"
+    ]
+  },
+  "ertms": {
+    "nombre": "Equipo ERTMS/ETCS (LEU, RBC...)",
+    "patrones": [
+      "\\bleu\\b",
+      "\\brbc\\b",
+      "\\bertms",
+      "\\betcs"
+    ]
+  },
+  "armario": {
+    "nombre": "Armario / caseta de equipos",
+    "patrones": [
+      "\\barmario(s)?",
+      "\\bcaseta(s)? (de )?(equipos|senalizacion)"
+    ]
+  },
+  "enclavamiento": {
+    "nombre": "Enclavamiento",
+    "patrones": [
+      "\\benclavamiento(s)?",
+      "\\bence\\b"
+    ]
+  },
+  "edificio_tecnico": {
+    "nombre": "Edificio técnico",
+    "patrones": [
+      "\\bedificio(s)? tecnico",
+      "\\bshelter",
+      "\\bedificio prefabricado"
+    ]
+  },
+  "cable": {
+    "nombre": "Cable",
+    "patrones": [
+      "^(suministro,? (y )?(tendido|montaje)( y conexionado)? de |tendido de |suministro de )?(cable|manguera)",
+      "\\bcable (de )?(senalizacion|energia|fibra|cuadretes|par|comunicaciones)",
+      "\\btendido (en [a-z ()]{0,40})?de (cable|manguera)"
+    ]
+  },
+  "canalizacion": {
+    "nombre": "Canalización / canaleta / zanja",
+    "patrones": [
+      "\\bcanaleta",
+      "\\bcanalizacion",
+      "\\bzanja",
+      "\\bprisma de tubos",
+      "\\barqueta",
+      "\\bpercha",
+      "\\bcamara de registro"
+    ]
+  },
+  "cimentacion": {
+    "nombre": "Cimentación / bancada / macizo",
+    "patrones": [
+      "\\bcimentacion",
+      "\\bmacizo",
+      "\\bbancada",
+      "\\bdado de hormigon"
+    ]
+  },
+  "puesta_tierra": {
+    "nombre": "Puesta a tierra",
+    "patrones": [
+      "\\bpuesta(s)? a tierra",
+      "\\bpica(s)? de tierra"
+    ]
+  },
+  "malla": {
+    "nombre": "Malla / pantalla antivandálica",
+    "patrones": [
+      "\\bmalla antivandalica",
+      "\\bpantalla antivandalica",
+      "\\bmalla de proteccion"
+    ]
+  },
+  "dco": {
+    "nombre": "Detector de caída de objetos",
+    "patrones": [
+      "\\bdetector(es)? de caida de objetos",
+      "\\bdco\\b"
+    ]
+  },
+  "energia": {
+    "nombre": "Energía de señalización (SAI, transformador, grupo)",
+    "patrones": [
+      "\\bsai\\b",
+      "\\btransformador",
+      "\\bgrupo electrogeno",
+      "\\bcuadro electrico"
+    ]
+  },
+  "ctc": {
+    "nombre": "CTC / telemando",
+    "patrones": [
+      "\\bctc\\b",
+      "\\btelemando"
+    ]
+  },
+  "telecom": {
+    "nombre": "Telecomunicaciones (transmisión, telefonía, GSM-R)",
+    "patrones": [
+      "\\btransmision",
+      "\\btelefon",
+      "\\bgsm-?r",
+      "\\bequipo sdh|\\bswitch|\\brouter"
+    ]
+  },
+  "videovigilancia": {
+    "nombre": "Videovigilancia / control de accesos / intrusión",
+    "patrones": [
+      "\\bcamara (de )?(video|cctv|fija|domo)",
+      "\\bcctv",
+      "\\bintrusion",
+      "\\bcontrol de accesos"
+    ]
+  }
 }

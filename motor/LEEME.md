@@ -30,6 +30,11 @@ memoria: «el armario se atornillará a la bancada»
             veredicto «calla» hasta que el experto normativo lo ate a norma/edición/apartado → hallazgo N… (bloque 2)
 ```
 
+Además, `componentes.json` recoge lo que el texto de una partida dice que **incluye** («con 2 timonerías,
+anclajes y bastidor»). El lector ata cada artículo del pliego a su partida por el código («ARTÍCULO III.1.5.1.
+CFAW000001 …») y compara con el descompuesto. Un recurso con rendimiento 0 cuenta como no pagado.
+En el 0317 real esto saca solo el caso de las timonerías de CFAW000001 (hallazgo T).
+
 Estados del vínculo: `pagado` (en el descompuesto), `solo_texto` (el texto de la partida lo nombra
 pero el descompuesto no lo paga: Adif dirá «incluido en el precio»), `no_encontrado`, `pendiente` (no hay BC3).
 
@@ -38,4 +43,6 @@ pero el descompuesto no lo paga: Adif dirá «incluido en el precio»), `no_enco
 - Los requisitos de `descomposiciones.json` son plantillas de criterio: falta atarlos a la norma vigente (días 5–7).
 - El PK suelto «123+456» sin prefijo PK puede dar falsos positivos en textos normativos.
 - Sin OCR: las páginas escaneadas se listan como aviso.
-- Las pruebas usan un proyecto sintético; falta pasar el 0317 y el DCO reales (fuera del repo).
+- Las pruebas del repo usan un proyecto sintético. El 0317 real se ha pasado fuera del repo (los datos de cliente no entran).
+- La cadena por verbos («conexionar», «poner a tierra») es ruidosa con descompuestos BPA, que pagan conjuntos y no tornillería: falta el criterio de qué material compuesto cubre qué.
+- Las líneas y tramos salen de memoria y anejos; el pliego no se usa para el alcance porque trae texto genérico de otras líneas.
