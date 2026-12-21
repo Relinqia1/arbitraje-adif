@@ -1,0 +1,17 @@
+{
+  "_nota": "Criterio propio (capa N) del agente NoBo-DeBo-AsBo, versión 0. Para cada tema: palabras que lo reconocen, evidencias que suele pedir el evaluador para cerrar el punto, quién las produce y palabras para buscar en el presupuesto la partida que paga ese trabajo. Se amplía con cada registro de observaciones cerrado.",
+  "temas": {
+    "componentes_ic": {"palabras": ["componente de interoperabilidad", "componentes de interoperabilidad", "constituent", "certificado ce", "declaracion ce", "certificado cb"], "evidencias": ["declaracion_conformidad", "condiciones_uso"], "quien": "Tecnólogo / fabricante", "partidas": ["documentacion", "certific"]},
+    "seguridad_rams": {"palabras": ["seguridad", "safety", "fiabilidad", "disponibilidad", "rams", "sil", "riesgo", "peligro", "402/2013", "mcs"], "evidencias": ["analisis_riesgos", "sil", "condiciones_uso"], "quien": "Tecnólogo (caso de seguridad genérico) + contratista (específico) ; AsBo evalúa", "partidas": ["rams", "seguridad", "evaluacion independiente"]},
+    "mantenimiento": {"palabras": ["mantenimiento", "maintenance", "4.5", "4.2.20", "edad y el desgaste"], "evidencias": ["mantenimiento"], "quien": "Tecnólogo (plan) + Adif (aplicación)", "partidas": ["documentacion", "formacion", "mantenimiento"]},
+    "cem": {"palabras": ["electromagnet", "cem", "emc", "50121"], "evidencias": ["cem", "pruebas"], "quien": "Tecnólogo", "partidas": ["pruebas", "documentacion"]},
+    "etcs_eurobalizas": {"palabras": ["etcs", "ertms", "eurobaliza", "leu", "rbc", "subset", "etcs-id", "nid_"], "evidencias": ["subset", "declaracion_conformidad", "pruebas", "planos_asbuilt"], "quien": "Tecnólogo ERTMS", "partidas": ["ertms", "etcs", "pruebas", "ingenieria"]},
+    "asfa": {"palabras": ["asfa", "baliza", "ucdig", "eicp", "nas 154", "03.365.003"], "evidencias": ["ppi_series", "planos_asbuilt", "declaracion_conformidad", "perfil_gradientes", "acopios"], "quien": "Contratista (PPI, as-built) + tecnólogo (CoC)", "partidas": ["asfa", "pruebas", "documentacion"]},
+    "gsmr": {"palabras": ["gsm-r", "gsmr", "radio", "frmcs"], "evidencias": ["declaracion_conformidad", "sil", "pruebas"], "quien": "Tecnólogo de telecomunicaciones", "partidas": ["gsm", "telecomunicaciones moviles", "pruebas"]},
+    "deteccion_tren": {"palabras": ["deteccion de tren", "circuito de via", "contador de ejes", "cde", "detection"], "evidencias": ["pruebas", "condiciones_uso", "planos_asbuilt"], "quien": "Tecnólogo + contratista", "partidas": ["deteccion", "pruebas"]},
+    "enclavamiento": {"palabras": ["enclavamiento", "interlocking"], "evidencias": ["pruebas", "analisis_riesgos", "planos_asbuilt"], "quien": "Tecnólogo del enclavamiento", "partidas": ["enclavamiento", "pruebas", "ingenieria"]},
+    "diseño_proyecto": {"palabras": ["proyecto", "diseño", "design", "dvi", "verificacion intermedia"], "evidencias": ["dvi_previo", "planos_asbuilt"], "quien": "Proyectista / Adif", "partidas": ["ingenieria", "documentacion"]},
+    "documental": {"palabras": ["tira de via", "plano", "ppi", "acopio", "numero de serie", "gradiente", "declividad"], "evidencias": ["ppi_series", "planos_asbuilt", "acopios", "perfil_gradientes"], "quien": "Contratista", "partidas": ["documentacion", "as built"]},
+    "no_aplica": {"palabras": ["no entra en el ambito", "no aplicable", "no aplica", "a bordo", "rolling stock", "material rodante"], "evidencias": [], "quien": "—", "partidas": []}
+  }
+}

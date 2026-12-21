@@ -22,9 +22,11 @@ class PuntoEvaluacion:
     organismo: str = ""        # Ricardo, BV, Certifer, Cetren...
     requisito: str = ""        # cláusula: «ETI CMS 2023 3.2.1-1», «NAS 154 ap. 3», «4.2.3»
     titulo: str = ""
+    descripcion: str = ""      # texto del requisito u observación
     fase: str = ""             # diseño | montaje/ejecución | producción | ...
     evidencia_pedida: str = "" # lo que el evaluador pide para cerrar el punto
     respuesta: str = ""
+    resolucion: str = ""       # cómo lo cerró el evaluador (lo «demostrado»)
     estado: str = ""           # abierto | cerrado | no aplica | ...
     clase: str = ""            # mayor | observación | ...
 
@@ -38,9 +40,10 @@ _CAMPOS = [
                    "titulo/requisito", "nº1", "apartado", "id")),
     ("titulo", ("título", "title", "aspecto", "documento")),
     ("fase", ("fase de evaluación", "assessment phase", "tipo de evidencia")),
-    ("evidencia_pedida", ("ricardo consulta", "ricardo query", "preguntas y comentarios", "comentario(s) bv",
-                          "qué debe evaluarse", "descripción")),
+    ("evidencia_pedida", ("ricardo consulta", "ricardo query", "preguntas y comentarios", "comentario(s) bv")),
+    ("descripcion", ("descripción", "description", "qué debe evaluarse")),
     ("respuesta", ("respuesta del cliente", "client response", "respuesta a comentarios", "respuesta")),
+    ("resolucion", ("resolucion", "analisis", "declaracion de evaluacion final", "final assessment statement")),
     ("estado", ("estado de cumplimiento", "compliance status", "bv estado", "estado")),
     ("clase", ("clase", "tipo")),
 ]
@@ -53,11 +56,15 @@ def _cabecera(filas):
         celdas = [re.sub(r"\s+", " ", patrones.normaliza(str(c or ""))).strip() for c in f]
         mapa = {}
         for campo, claves in _CAMPOS:
-            for j, c in enumerate(celdas):
-                if j in mapa.values() or not c:
-                    continue
-                if any(c == k or c.startswith(k) for k in claves):
-                    mapa[campo] = j
+            claves = [patrones.normaliza(k) for k in claves]
+            hecho = False
+            for k in claves:                 # el orden de las claves manda
+                for j, c in enumerate(celdas):
+                    if c and j not in mapa.values() and (c == k or c.startswith(k)):
+                        mapa[campo] = j
+                        hecho = True
+                        break
+                if hecho:
                     break
         if "requisito" in mapa and len(mapa) >= 3:
             return i, mapa
@@ -89,9 +96,9 @@ def leer_matriz(ruta: str | Path) -> list[PuntoEvaluacion]:
                 if not req:
                     continue
             p = PuntoEvaluacion(archivo=ruta.name, hoja=ws.title, requisito=req, titulo=g("titulo"),
-                                fase=g("fase") or ws.title, evidencia_pedida=g("evidencia_pedida"),
-                                respuesta=g("respuesta"), estado=g("estado"), clase=g("clase"))
-            if p.evidencia_pedida or p.estado or p.titulo:
+                                descripcion=g("descripcion"), fase=g("fase") or ws.title, evidencia_pedida=g("evidencia_pedida"),
+                                respuesta=g("respuesta"), resolucion=g("resolucion"), estado=g("estado"), clase=g("clase"))
+            if p.evidencia_pedida or p.estado or p.titulo or p.descripcion:
                 out.append(p)
     org = next((o for k, o in _ORGANISMO if k in texto_libro or k in ruta.name.lower()), "")
     for p in out:
@@ -119,5 +126,6 @@ EVIDENCIAS = {
 
 
 def evidencias(punto: PuntoEvaluacion) -> list[str]:
-    t = patrones.normaliza(" ".join([punto.evidencia_pedida, punto.respuesta]))
+    t = patrones.normaliza(" ".join([punto.evidencia_pedida, punto.descripcion if punto.organismo == "Cetren" else "",
+                                     punto.respuesta, punto.resolucion]))
     return [k for k, claves in EVIDENCIAS.items() if any(c in t for c in claves)]
