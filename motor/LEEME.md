@@ -18,6 +18,7 @@ python -m pytest motor/tests
 | Lector unificado | `lector/ficha.py` | 1) alcance: líneas, tramos, fronteras de PK; 2) lo que se monta, desde el BC3 y desde los documentos (lo que nadie paga queda «SIN PARTIDA»); 3) cadena verbo → recursos → requisitos. |
 | Conocimiento | `conocimiento/*.json` | Catálogo de elementos y descomposiciones de actividades (capa N, ampliable por el curador). |
 | Orquestador | `orquestador.py` | Bloques en orden, agentes de un bloque en paralelo, devoluciones a bloques anteriores. |
+| Precios de la BPA | `precios/` | Ejecuta los programas ~P de los cuadros de Adif (BC3 o `.men`) y da el descompuesto y el precio de un código con opciones, como CIA010abd. Si falta un dato, da error: no rellena huecos. |
 | Agentes | `agentes/` | `lector` (bloque 0) y `cadena` (bloque 1), el primero que escribe hallazgos. |
 
 ## La cadena proyecto → presupuesto → norma
@@ -46,3 +47,4 @@ pero el descompuesto no lo paga: Adif dirá «incluido en el precio»), `no_enco
 - Las pruebas del repo usan un proyecto sintético. El 0317 real se ha pasado fuera del repo (los datos de cliente no entran).
 - La cadena por verbos («conexionar», «poner a tierra») es ruidosa con descompuestos BPA, que pagan conjuntos y no tornillería: falta el criterio de qué material compuesto cubre qué.
 - Las líneas y tramos salen de memoria y anejos; el pliego no se usa para el alcance porque trae texto genérico de otras líneas.
+- `precios/`: 12 de las 3.062 familias del cuadro 2026 tienen errores de escritura en su programa y no se calculan.
